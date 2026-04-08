@@ -1,0 +1,1 @@
+Zhang X, de Maat V, Guzmán Prieto AM, et al. RNA-seq and Tn-seq reveal fitness determinants of vancomycin-resistant Enterococcus faecium during growth in human serum. BMC Genomics. 2017;18(1):893. Published 2017 Nov 21. doi:10.1186/s12864-017-4299-9

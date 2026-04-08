@@ -1,0 +1,1 @@
+Daily log of your work 

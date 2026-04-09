@@ -33,5 +33,7 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 Assemblies analysis will take more time.
 # 4. Time from for the project and **time checkpoints/deadlines** for specific analysis?
 <img width="377" height="464" alt="Captura de pantalla 2026-04-09 a les 20 32 41" src="https://github.com/user-attachments/assets/fc7fa704-9859-46dc-941b-08113d3d408c" />
+
 # 5. **Type of data** and **space** needed to **store** the data?
+
 # 6. **Organization** of the data.

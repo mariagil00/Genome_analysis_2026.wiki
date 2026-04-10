@@ -36,17 +36,19 @@ Assemblies analysis will take more time.
 
 # 5. **Type of data** and **space** needed to **store** the data?
 Inside the folder of raw data uploaded from UPPMAX (/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017) in my home directory by a symbolic link we have different data:
-1. Genomics data
-1. 1. Illumina 
+
+**Genomics data**
+_Illumina (2 files)_ 
 
 E745-1.L500_SZAXPI015146-56_1_clean.fq --> 123.9 MB
+
 E745-1.L500_SZAXPI015146-56_2_clean.fq --> 130.88 MB
 
-1. 2. Nanopore
+_Nanopore (1 file)_
 
 E745_all.fasta --> 38.7 MB
 
-1. 3. PacBio
+_PacBio (6 files)_
 
 m131023_233432_42174_c100519312550000001823081209281335_s1_X0.1.subreads.fastq --> 50.5 MB
 m131023_233432_42174_c100519312550000001823081209281335_s1_X0.2.subreads.fastq --> 58.3 MB
@@ -55,11 +57,11 @@ m131024_200535_42174_c100563672550000001823084212221342_s1_p0.1.subreads.fastq -
 m131024_200535_42174_c100563672550000001823084212221342_s1_p0.2.subreads.fastq --> 114.3 MB
 m131024_200535_42174_c100563672550000001823084212221342_s1_p0.3.subreads.fastq --> 100.4 MB
 
-2. Transcriptomic data
+**Transcriptomic data**
 
-2. 1. RNA-Seq_BH
+_RNA-Seq_BH_
 
-2. 1. 1. Raw
+_Raw_
 
 ERR1797972_1.fastq --> 2.1 GB
 ERR1797972_2.fastq --> 2.1 GB
@@ -68,7 +70,7 @@ ERR1797973_2.fastq --> 1.9 GB
 ERR1797974_1.fastq --> 1.8 GB
 ERR1797974_2.fastq --> 1.8 GB
 
-2. 1. 2. Trimmed
+_Trimmed_
 
 trim_paired_ERR1797972_pass_1.fastq --> 1.2 GB
 trim_paired_ERR1797972_pass_2.fastq --> 1.2 GB
@@ -83,9 +85,9 @@ trim_single_ERR1797973_pass_2.fastq --> 8.6 MB
 trim_single_ERR1797974_pass_1.fastq --> 555.7 MB
 trim_single_ERR1797974_pass_2.fastq --> 7.5 MB
 
-2. 2. RNA-Seq_Serum
+_RNA-Seq_Serum_
 
-2. 2. 1. Raw
+_Raw_
 
 ERR1797969_pass_1.fastq --> 21.1 MB
 ERR1797969_pass_2.fastq --> 21.2 MB
@@ -94,7 +96,7 @@ ERR1797970_pass_2.fastq --> 2.0 GB
 ERR1797971_pass_1.fastq --> 2.1 GB
 ERR1797971_pass_2.fastq --> 2.1 GB
 
-2. 2. 2. Trimmed
+_Trimmed_
 
 trim_paired_ERR1797969_pass_1.fastq --> 1.0 GB
 trim_paired_ERR1797969_pass_2.fastq --> 1.0 GB
@@ -109,19 +111,19 @@ trim_single_ERR1797970_pass_2.fastq --> 8.6 MB
 trim_single_ERR1797971_pass_1.fastq --> 591.1 MB
 trim_single_ERR1797971_pass_2.fastq --> 8.1 MB
 
-2. 3. Tn-Seq_BHI
+_Tn-Seq_BHI_
 
 trim_ERR1801012_pass.fastq --> 252.3 MB 
 trim_ERR1801013_pass.fastq --> 240.5 MB 
 trim_ERR1801014_pass.fastq --> 233.2 MB 
 
-2. 3. Tn-Seq_HSerum
+_Tn-Seq_HSerum_
 
 trim_ERR1801009_pass.fastq --> 248.0 MB
 trim_ERR1801010_pass.fastq --> 262.7 MB
 trim_ERR1801011_pass.fastq --> 255.0 MB
 
-2. 4. Tn-Seq_Serum
+_Tn-Seq_Serum_
 
 trim_ERR1801006_pass.fastq --> 275.2 MB
 trim_ERR1801007_pass.fastq --> 289.8 MB

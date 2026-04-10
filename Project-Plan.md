@@ -18,7 +18,7 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 # 2.  What type of **analysis** should I perform and **softwares** used to answer the questions?
 **Basic analysis**
 * Reads preprocessing: trimming + quality check (before and after) --> **FastQC** + **Trimmomatic**
-* Genome assembly of _E. faecium_ with PacBio reads --> **Flye**
+* Genome assembly of _E. faecium_ with PacBio reads --> **Canu**
 * Assembly evaluation --> **QUAST**
 * Structural and functional annotation --> **Prokka**
 * Synteny comparison with a closely related genome --> **Blast** for comparison and **Artemis Comparison Tool (ACT)** for visualization

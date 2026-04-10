@@ -38,6 +38,7 @@ Assemblies analysis will take more time.
 Inside the folder of raw data uploaded from UPPMAX (/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017) in my home directory by a symbolic link we have different data:
 
 **Genomics data**
+
 _Illumina (2 files)_ 
 
 E745-1.L500_SZAXPI015146-56_1_clean.fq --> 123.9 MB

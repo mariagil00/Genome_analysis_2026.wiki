@@ -22,12 +22,12 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 * Assembly evaluation --> **QUAST**
 * Structural and functional annotation --> **Prokka**
 * Synteny comparison with a closely related genome --> **Blast** for comparison and **Artemis Comparison Tool (ACT)** for visualization
-* RNA-Seq reads alignment against the assembled genome --> **BWA** for mapping, **Htseq** to count the reads and **Deseq2** for the Differential Expression.
+* RNA-Seq reads alignment against the assembled genome --> **BWA** for mapping, **Htseq** to count the paired-end reads and **Deseq2** for the Differential Expression.
 * Differential expression analysis between rich medium and heat-inactivated serum conditions --> **DESeq2**
 
 **Extra analysis**
 * SNP calling --> **BWA** for mapping, **SAMtools** to manipulate SAM format files and **BCFtools** to find SNPs.
-* Identify essential genes for growth in human serum based on Tn-seq data --> **BWA** for mapping, **Htseq** to count the reads and **Deseq2** for the Differential Expression.
+* Identify essential genes for growth in human serum based on Tn-seq data --> **BWA** for mapping, **Htseq** to count the single reads and **Deseq2** for the Differential Expression.
 
 # 3. Any **time bottlenecks**? Which analysis will require more time?
 <img width="241" height="225" alt="image" src="https://github.com/user-attachments/assets/eff95ff7-9998-4da2-b4e0-ede5b31f3275" />

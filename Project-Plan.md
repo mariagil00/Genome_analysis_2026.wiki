@@ -22,15 +22,30 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 * Assembly evaluation --> **QUAST**
 * Structural and functional annotation --> **Prokka**
 * Synteny comparison with a closely related genome --> **Blast** for comparison and **Artemis Comparison Tool (ACT)** for visualization
-* RNA-Seq reads alignment against the assembled genome --> **BWA**
+* RNA-Seq reads alignment against the assembled genome --> **BWA** for mapping, **Htseq** to count the reads and **Deseq2** for the Differential Expression.
 * Differential expression analysis between rich medium and heat-inactivated serum conditions --> **DESeq2**
 
 **Extra analysis**
 * SNP calling --> **BWA** for mapping, **SAMtools** to manipulate SAM format files and **BCFtools** to find SNPs.
-* Identify essential genes for growth in human serum based on Tn-seq data --> 
+* Identify essential genes for growth in human serum based on Tn-seq data --> **BWA** for mapping, **Htseq** to count the reads and **Deseq2** for the Differential Expression.
 
 # 3. Any **time bottlenecks**? Which analysis will require more time?
-Assemblies analysis will take more time.
+<head></head>
+Software | Running time
+-- | --
+FastQC | 10 min
+Trimmomatic | 50 min/file
+Canu | 2,5 hours
+QUAST | 15 min
+Prokka | 5 min
+Blast | 1 min
+ACT | -
+BWA | 15/30 min
+Htseq |  
+DESeq2 | A few minutes
+
+
+
 # 4. Time from for the project and **time checkpoints/deadlines** for specific analysis?
 <img width="377" height="464" alt="Captura de pantalla 2026-04-09 a les 20 32 41" src="https://github.com/user-attachments/assets/fc7fa704-9859-46dc-941b-08113d3d408c" />
 

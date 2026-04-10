@@ -40,6 +40,7 @@ Inside the folder of raw data uploaded from UPPMAX (/proj/uppmax2026-1-61/Genome
 1. 1. Illumina 
 
 E745-1.L500_SZAXPI015146-56_1_clean.fq --> 123.9 MB
+
 E745-1.L500_SZAXPI015146-56_2_clean.fq --> 130.88 MB
 
 1. 2. Nanopore

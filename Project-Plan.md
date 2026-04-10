@@ -65,10 +65,15 @@ _RNA-Seq_BH_
 _Raw (6 files)_
 
 ERR1797972_1.fastq --> 2.1 GB
+
 ERR1797972_2.fastq --> 2.1 GB
+
 ERR1797973_1.fastq --> 1.8 GB
+
 ERR1797973_2.fastq --> 1.9 GB
+
 ERR1797974_1.fastq --> 1.8 GB
+
 ERR1797974_2.fastq --> 1.8 GB
 
 _Trimmed (12 files)_
@@ -91,10 +96,15 @@ _RNA-Seq_Serum_
 _Raw (6 files)_
  
 ERR1797969_pass_1.fastq --> 21.1 MB
+
 ERR1797969_pass_2.fastq --> 21.2 MB
+
 ERR1797970_pass_1.fastq --> 2.0 GB
+
 ERR1797970_pass_2.fastq --> 2.0 GB
+
 ERR1797971_pass_1.fastq --> 2.1 GB
+
 ERR1797971_pass_2.fastq --> 2.1 GB
 
 _Trimmed (12 files)_
@@ -115,19 +125,25 @@ trim_single_ERR1797971_pass_2.fastq --> 8.1 MB
 _Tn-Seq_BHI (3 files)_
 
 trim_ERR1801012_pass.fastq --> 252.3 MB 
-trim_ERR1801013_pass.fastq --> 240.5 MB 
+
+trim_ERR1801013_pass.fastq --> 240.5 MB
+ 
 trim_ERR1801014_pass.fastq --> 233.2 MB 
 
 _Tn-Seq_HSerum (3 files)_
 
 trim_ERR1801009_pass.fastq --> 248.0 MB
+
 trim_ERR1801010_pass.fastq --> 262.7 MB
+
 trim_ERR1801011_pass.fastq --> 255.0 MB
 
 _Tn-Seq_Serum (3 files)_
 
 trim_ERR1801006_pass.fastq --> 275.2 MB
+
 trim_ERR1801007_pass.fastq --> 289.8 MB
+
 trim_ERR1801008_pass.fastq --> 181.4 MB
 
 #5. 1. Metadata

@@ -30,19 +30,7 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 * Identify essential genes for growth in human serum based on Tn-seq data --> **BWA** for mapping, **Htseq** to count the reads and **Deseq2** for the Differential Expression.
 
 # 3. Any **time bottlenecks**? Which analysis will require more time?
-<head></head>
-Software | Running time
--- | --
-FastQC | 10 min
-Trimmomatic | 50 min/file
-Canu | 2,5 hours
-QUAST | 15 min
-Prokka | 5 min
-Blast | 1 min
-ACT | -
-BWA | 15/30 min
-Htseq |  
-DESeq2 | A few minutes
+
 
 
 

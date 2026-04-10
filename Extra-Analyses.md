@@ -4,7 +4,7 @@
 ## Results
 ## Short discussion
 
-# Evaluate antibiotic resistance potential
+# Identify essential genes for growth in human serum based on Tn-seq data
 ## Description
 ## Methods
 ## Results

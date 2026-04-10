@@ -30,6 +30,7 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 * Identify essential genes for growth in human serum based on Tn-seq data --> **BWA** for mapping, **Htseq** to count the reads and **Deseq2** for the Differential Expression.
 
 # 3. Any **time bottlenecks**? Which analysis will require more time?
+<img width="241" height="225" alt="image" src="https://github.com/user-attachments/assets/eff95ff7-9998-4da2-b4e0-ede5b31f3275" />
 
 
 

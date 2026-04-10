@@ -1,4 +1,4 @@
-# Plasmid identification
+# SNP calling
 ## Description
 ## Methods
 ## Results

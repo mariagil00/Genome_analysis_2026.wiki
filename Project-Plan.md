@@ -16,18 +16,7 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 * Which genes are essential for growing _E. faecium_ in human serum (based on Tn-seq data)?
 
 # 2.  What type of **analysis** should I perform and **softwares** used to answer the questions?
-**Basic analysis**
-* Reads preprocessing: trimming + quality check (before and after) --> **FastQC** for reads quality control and **Trimmomatic** for short reads preprocessing.
-* Genome assembly of _E. faecium_ with PacBio reads --> **Canu**
-* Assembly evaluation --> **QUAST**
-* Structural and functional annotation --> **Prokka**
-* Synteny comparison with a closely related genome --> **Blast** for comparison and **Artemis Comparison Tool (ACT)** for visualization
-* RNA-Seq reads alignment against the assembled genome --> **BWA** for mapping, **Htseq** to count the paired-end reads and **Deseq2** for the Differential Expression.
-* Differential expression analysis between rich medium and heat-inactivated serum conditions --> **DESeq2**
-
-**Extra analysis**
-* SNP calling --> **BWA** for mapping, **SAMtools** to manipulate SAM format files and **BCFtools** to find SNPs.
-* Identify essential genes for growth in human serum based on Tn-seq data --> **BWA** for mapping, **Htseq** to count the single reads and **Deseq2** for the Differential Expression.
+<img width="799" height="592" alt="Workflow drawio" src="https://github.com/user-attachments/assets/33cdc2d3-df64-4aec-bb70-360be6c01821" />
 
 # 3. Any **time bottlenecks**? Which analysis will require more time?
 <img width="241" height="225" alt="image" src="https://github.com/user-attachments/assets/eff95ff7-9998-4da2-b4e0-ede5b31f3275" />

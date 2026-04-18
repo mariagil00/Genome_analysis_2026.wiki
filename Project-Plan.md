@@ -26,7 +26,8 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 
 
 # 4. Time from for the project and **time checkpoints/deadlines** for specific analysis?
-<img width="377" height="464" alt="Captura de pantalla 2026-04-09 a les 20 32 41" src="https://github.com/user-attachments/assets/fc7fa704-9859-46dc-941b-08113d3d408c" />
+<img width="722" height="443" alt="Captura de pantalla 2026-04-19 a les 0 11 55" src="https://github.com/user-attachments/assets/c33ec052-8c9c-4b04-aab7-65bdeace22f5" />
+
 
 # 5. **Type of data** and **space** needed to **store** the data?
 Inside the folder of raw data uploaded from UPPMAX (/proj/uppmax2026-1-61/Genome_Analysis/1_Zhang_2017) in my home directory by a symbolic link we have different data:

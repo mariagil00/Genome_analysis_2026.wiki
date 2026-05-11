@@ -5,6 +5,11 @@ De novo assembly of PacBio reads (long reads) of DNA.
 ## Methods
 Canu (version 2.3): De novo whole-genome shotgun (WGS) assembler designed for long-read sequencing technologies (PacBio RS II or Oxford Nanopore MinION). It assembles into uniquely-assemblable contigs (unitigs). It does correction, trimming and unitig.
 
+Command:
+module load canu/2.3-GCCcore-13.3.0-Java-17 
+module load SAMtools/1.22.1-GCC-13.3.0
+canu -p e.faecium -d /home/magi1969/Genome_analysis_2026/results genomeSize=3.2m useGrid=false -raw -pacbio /home/magi1969/Genome_analysis_2026/raw_data/genomics_data/PacBio/*.gz
+
 ## Results
 Found, in version 2, after consensus generation:
 

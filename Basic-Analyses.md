@@ -7,9 +7,13 @@ Canu (version 2.3): De novo whole-genome shotgun (WGS) assembler designed for lo
 
 ## Results
 Found, in version 2, after consensus generation:
+
 contigs:      9 sequences, total length 3140784 bp (including 1 repeats of total length 7042 bp).
+
 bubbles:      1 sequences, total length 15016 bp.
+
 unassembled:  27 sequences, total length 147705 bp.
+
 Contig sizes based on genome size 3.2mbp:
 
            NG (bp)  LG (contigs)    sum (bp)

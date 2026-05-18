@@ -16,7 +16,8 @@ Also, to learn how to document all the analysis that I will do by creating a Git
 * Which genes are essential for growing _E. faecium_ in human serum (based on Tn-seq data)?
 
 # 2.  What type of **analysis** should I perform and **softwares** used to answer the questions?
-<img width="798" height="595" alt="Captura de pantalla 2026-04-18 a les 22 48 55" src="https://github.com/user-attachments/assets/97437b69-618b-43c1-ba1c-dc2b3345436f" />
+<img width="813" height="603" alt="Workflow_GA_project drawio" src="https://github.com/user-attachments/assets/aa3a26c5-bd37-4419-9544-45b832b33232" />
+
 
 
 # 3. Any **time bottlenecks**? Which analysis will require more time?

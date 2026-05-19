@@ -3,9 +3,20 @@ Each section belongs to one analyses with its corresponding methods, results and
 ## Description
 De novo assembly of PacBio reads (long reads) of DNA.
 ## Methods
-Canu (version 2.3): De novo whole-genome shotgun (WGS) assembler designed for long-read sequencing technologies (PacBio RS II or Oxford Nanopore MinION). It assembles into uniquely-assemblable contigs (unitigs). It does correction, trimming and unitig.
+Canu (version 2.3): De novo whole-genome shotgun (WGS) assembler designed for long-read sequencing technologies (PacBio RS II or Oxford Nanopore MinION). It assembles into uniquely-assemblable contigs (unitigs). It does correction, trimming and unitig construction.
 
 ## Results
+It outputs status messages, execution logs and some analysis to the console.
+Most of the results are found in the file with .report extension: 
+RAW DATA:
+Found 100836 reads --> 533813323 bases = 166.81 x coverage.
+CORRECTION:
+Found 77120 reads --> 114228681 bases = 132.574 x coverage.
+TRIMMING:
+Found 13749 reads --> 114228681 bases = 35.69 x coverage.
+UNITIGS: 
+Found 13710 reads --> 109388922 bases = 34.18x coverage.
+
 Found, in version 2, after consensus generation:
 
 contigs:      9 sequences, total length 3140784 bp (including 1 repeats of total length 7042 bp).
@@ -27,6 +38,7 @@ Contig sizes based on genome size 3.2mbp:
      70     2775136             1     2775136
      80     2775136             1     2775136
      90      218569             2     2993705
+
 ## Short discussion
 
 # Assembly evaluation

@@ -3,7 +3,8 @@ Each section belongs to one analyses with its corresponding methods, results and
 ## Description
 De novo assembly of PacBio reads (long reads) of DNA.
 ## Methods
-Canu (version 2.3): de novo whole-genome shotgun (WGS) assembler designed for long-read sequencing technologies (PacBio RS II or Oxford Nanopore MinION). It assembles into uniquely-assemblable contigs (unitigs). It does correction, trimming and unitig construction.
+Canu (version 2.3): de novo whole-genome shotgun (WGS) assembler designed for long-read sequencing technologies (PacBio RS II or Oxford Nanopore MinION). It assembles into uniquely-assemblable contigs (unitigs). It does correction, trimming and unitig construction. 
+PacBio reads belong to the sequencing of the Enteroccocus faecium (E745 strain) species. 
 
 ## Results
 It outputs status messages, execution logs and some analysis to the console.
@@ -50,9 +51,42 @@ Contig sizes based on genome size 3.2mbp:
 Evaluation of how good is the de novo assembled genome from PacBio reads.
 ## Methods
 Quast (version 5.3.0): evaluates genome assembly with different metrics. 
+No reference genome was used, only the .contigs.fasta file obtained in Canu analysis (de novo assembly).
+Also the expected genome size of the species E.faecium was specified. 
 
 
 ## Results
+Report files with different extensions were obtained (html, pdf, tex, tsv, txt). 
+Report.txt shows:
+Assembly                    e.faecium.contigs
+# contigs (>= 0 bp)         10               
+# contigs (>= 1000 bp)      10               
+# contigs (>= 5000 bp)      10               
+# contigs (>= 10000 bp)     9                
+# contigs (>= 25000 bp)     4                
+# contigs (>= 50000 bp)     2                
+Total length (>= 0 bp)      3155800          
+Total length (>= 1000 bp)   3155800          
+Total length (>= 5000 bp)   3155800          
+Total length (>= 10000 bp)  3148758          
+Total length (>= 25000 bp)  3062597          
+Total length (>= 50000 bp)  2993705          
+# contigs                   10               
+Largest contig              2775136          
+Total length                3155800          
+Estimated reference length  3200000          
+GC (%)                      37.79            
+N50                         2775136          
+NG50                        2775136          
+N90                         218569           
+NG90                        218569           
+auN                         2456808.1        
+auNG                        2422873.4        
+L50                         1                
+LG50                        1                
+L90                         2                
+LG90                        2  
+
 ## Short discussion
 
 # Structural and functional annotation

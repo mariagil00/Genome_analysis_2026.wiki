@@ -47,7 +47,11 @@ Contig sizes based on genome size 3.2mbp:
 
 # Assembly evaluation
 ## Description
+Evaluation of how good is the de novo assembled genome from PacBio reads.
 ## Methods
+Quast (version 5.3.0): 
+
+
 ## Results
 ## Short discussion
 

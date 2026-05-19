@@ -124,7 +124,9 @@ E745 strain vs VRE007 strain:
 
 # Reads preprocessing: trimming + quality check (before and after)
 ## Description
+RNA-seq reads used later for mapping against the reference genome (de novo assembled genome) to determine differential gene expression on E.faecium living in ruch medium BHI (Brain Heart Infusion) and human serum conditions comes from Illumina sequencing. This is a type of short-read sequencing technique that includes low-quality bases, adapters and residual reads that need to be removed in order to proceed with the downstream analyses. For this reason, for both conditions, the raw data obtained from RNA-seq (Illumina reads) is trimmed and its quality is checked before an after the trimming process in order to verify that the reads have now a good quality and the process worked well.
 ## Methods
+FastQC (version 
 ## Results
 ## Short discussion
 

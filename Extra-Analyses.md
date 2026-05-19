@@ -3,12 +3,21 @@
 Single Nucleotide Polymorphism (SNP) calling allow to identify which positions in the DNA sequence of an individual differs from a standard reference genome. In our case we use the short-reads from Illumina sequencing (raw data) and we map it against the de novo assembled genome (reference). From this mapping then we proceed with the SNP calling process to identify positional differences between the mapped reads (BAM file) and the reference genome (de novo assembled genome from Canu with PacBio reads). 
 
 ## Methods
-FastQC (version):
-Trimmomatic (version):
-BWA (version):
-SAMtools:
-BCFtools: 
+FastQC (version 0.12.1): check the quality of the Illumina short-reads after the trimming processs. 
+Trimmomatic (version 0.39): trimming, cropping and removing adapters from the Illumina reads. Paired-end mode (PE) since we have both forward (R1) and reverse (R1) reads from 1 sample.
+BWA (version 0.7.19): mapping RNA-seq reads (paired trimmed Illumine) against the reference genome (de novo assembled genome). 
+SAMtools (version 1.22.1): manipulation of the SAM file doing sorting, indexing and conversion to BAM file (saves coordinates where the short reads are alocated in the reference genome).
+BCFtools (version 1.22.1): finds SNPs and indels in the mapped short-reads (coordinates) compared to the reference genome (de novo assembled from Canu). 
+* mpileup command: reads the BAM file, from each position in the genome it considers the base from the reference and the base of each read, from there it calculates the quality of the base (depth). Finally it calcules the genotype likelihoods: probability of observing the reads given a specific genotype. (P reads | genotype). From there, the reference genome is used to determine matches or mismatches, and with the genotype likelihood we can distinguish if the observed differences (mismatches) are more consistent with a sequencing error (noise) or SNPs.
+* call command: receives the genotype likelihood and calculates which is the most probable genotype (real genome), since reads are considered observations of the real genome. Knowing the real genome it determines if there's a SNP (different genotype as the reference genome) or not (same genotype as the reference genome). -mv (m for multi-allelic and v for variants). 
+*view command: converts the .bcf file to .vcf file for a better visualization of the results. 
+ 
 ## Results
+BCFtools output is the .vcf file for our unic sample.
+.vcf file shows ......
+
+
+
 ## Short discussion
 
 # Annotation refinement

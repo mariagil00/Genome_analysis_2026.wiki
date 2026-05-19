@@ -4,7 +4,7 @@
 ## Results
 ## Short discussion
 
-# Identify essential genes for growth in human serum based on Tn-seq data
+# Annotation refinement
 ## Description
 ## Methods
 ## Results

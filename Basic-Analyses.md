@@ -190,12 +190,15 @@ Once the mapping of the RNA-seq reads against the reference genome is done, we n
 After the number of counts has been revealed together with the gene associated to the transcript, differential gene expression is done to ultimately reveal any possible differential expression of the genes transcribed (RNA-seq) by E.faecium between BHI and human serum conditions. 
  
 ## Methods
-Htseq (version 2.1.2,): count the reads that map to the de novo assembled genome (reference genome) to quantify quantitatively how many transcripts are expressed for each condition (BAM files, sorted by position). It also identifies to which genes corresponds the mapped reads by using the annotation files from the reference genome (.gff Prokka file without nucleotide sequences annotated from the Canu de novo assembly).  
+Htseq (version 2.1.2,): counts the reads that map to the de novo assembled genome (reference genome) to quantify quantitatively how many transcripts are expressed for each condition (BAM files, sorted by position). It also identifies to which genes corresponds the mapped reads by using the annotation files from the reference genome (.gff Prokka file without nucleotide sequences annotated from the Canu de novo assembly).  
 The counted reads are only the ones corresponding to coding sequences (CDS command) identified by their gene ID (ID command). Htseq is a slower process but its output data is perfectly suitable for posterior DESeq2 analysis. 
 
-DESeq2 (R library, version 1.48.2): 
+DESeq2 (R library, version 1.48.2): compares the expression of each gene/transcript based on the number of counts obtained with Htseq between BHI and human serum conditions. DESeq2 software uses a generalized linear model K_ij (i= gene, j = sample), where counts follows a Negative Binomial distribution with a fitted mean (mu_ij) and a gene-specific dispersion parameter alpha_i. From this distribution it can calculates the log2 fold change (log2FC), that measures the differential expression of each gene between the BHI and serum conditions.
+<img width="159" height="93" alt="Captura de pantalla 2026-05-19 a les 22 36 15" src="https://github.com/user-attachments/assets/250898a6-4cfa-406a-8b55-4b82ca055175" />
+
 
 ## Results
 Htseq software output is a .txt file for each sample and condition that contains the number of reads of each transcript, identified by its ID. 
+
 
 ## Short discussion

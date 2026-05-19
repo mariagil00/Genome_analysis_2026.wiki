@@ -172,7 +172,12 @@ The different analysis modules are:
 
 # RNA-Seq reads alignment against the assembled genome
 ## Description
+To determine which transcripts E.faecium expresses under BHI and human serum conditions, RNA-seq reads (trimmed and with high quality) are mapped against a reference genome, in our case, the de novo assembled genome from Canu.
 ## Methods
+BWA (version 0.7.19): mapping RNA-seq reads (trimmed Illumination) against the de novo assembled genome (reference genome). The algorithm used is BWA-MEM:
+* index command: constructs the FM-index for the reference genome to allow BWA to search faster for structures.
+* mem command: aligns the RNA-seq reads to the reference genome. 
+SAMtools (version 1.22.1): manipulation of the files in SAM format (Sequence Alignment/Map) obtained from the BWA analysis. SAM files are huge human readable files that contains the result of the alignment/mapping between the reads and reference genome. Since they are huge, they slow a lot the forward analysis and are very inefficient to work with. For that reason SAMtools does sorting (sort command by position and read name), merging, indexing (index command) and converts the SAM file format to BAM files (view command), which are binary compressed files that allow faster and more efficient analysis.  
 ## Results
 ## Short discussion
 

@@ -58,6 +58,18 @@ Also the expected genome size of the species E.faecium was specified.
 ## Results
 Report files with different extensions were obtained (html, pdf, tex, tsv, txt). 
 Report.txt shows:
+     Assembly  e.faecium.contigs   
+    ----------  ------------  
+      2775136             1     
+      2775136             1    
+      2775136             1    
+      2775136             1    
+      2775136             1    
+      2775136             1    
+      2775136             1    
+      2775136             1    
+       218569             2    
+
 Assembly                    e.faecium.contigs
 contigs (>= 0 bp)         10               
 contigs (>= 1000 bp)      10               

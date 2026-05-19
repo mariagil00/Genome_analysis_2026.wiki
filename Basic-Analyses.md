@@ -126,7 +126,9 @@ E745 strain vs VRE007 strain:
 ## Description
 RNA-seq reads used later for mapping against the reference genome (de novo assembled genome) to determine differential gene expression on E.faecium living in ruch medium BHI (Brain Heart Infusion) and human serum conditions comes from Illumina sequencing. This is a type of short-read sequencing technique that includes low-quality bases, adapters and residual reads that need to be removed in order to proceed with the downstream analyses. For this reason, for both conditions, the raw data obtained from RNA-seq (Illumina reads) is trimmed and its quality is checked before an after the trimming process in order to verify that the reads have now a good quality and the process worked well.
 ## Methods
-FastQC (version 
+FastQC (version 0.12.1): check the quality of the short-reads to verify that the raw data looks good or it has problems regarding the sequencer or the starting library material. The same, FastQC allows to assess the quality of the reads after trimming them.
+Trimmomatic (version 0.39): trims, crops and removes adapters from Illumina reads. It has two modes: Paired end and single end. Our RNA-seq raw data is paired end (PE), since we have a forward and reverse read (1 and 2.fastq). PE is specified in the commands, with all the trimming steps and associated parameters:
+
 ## Results
 ## Short discussion
 

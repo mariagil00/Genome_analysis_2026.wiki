@@ -58,46 +58,7 @@ Also the expected genome size of the species E.faecium was specified.
 ## Results
 Report files with different extensions were obtained (html, pdf, tex, tsv, txt). 
 Report.txt shows:
-     Assembly  e.faecium.contigs   
-    ----------  ------------  
-      2775136             1     
-      2775136             1    
-      2775136             1    
-      2775136             1    
-      2775136             1    
-      2775136             1    
-      2775136             1    
-      2775136             1    
-       218569             2    
-
-Assembly                    e.faecium.contigs
-contigs (>= 0 bp)         10               
-contigs (>= 1000 bp)      10               
-contigs (>= 5000 bp)      10               
-contigs (>= 10000 bp)     9                
-contigs (>= 25000 bp)     4                
-contigs (>= 50000 bp)     2                
-Total length (>= 0 bp)      3155800          
-Total length (>= 1000 bp)   3155800          
-Total length (>= 5000 bp)   3155800          
-Total length (>= 10000 bp)  3148758          
-Total length (>= 25000 bp)  3062597          
-Total length (>= 50000 bp)  2993705          
-contigs                   10               
-Largest contig              2775136          
-Total length                3155800          
-Estimated reference length  3200000          
-GC (%)                      37.79            
-N50                         2775136          
-NG50                        2775136          
-N90                         218569           
-NG90                        218569           
-auN                         2456808.1        
-auNG                        2422873.4        
-L50                         1                
-LG50                        1                
-L90                         2                
-LG90                        2  
+| Metric                     | Value            ||--------------------------|------------------|| # contigs                | 10               || Largest contig (bp)      | 2775136          || Total length (bp)        | 3155800          || Estimated genome size    | 3200000          || GC (%)                   | 37.79            || N50 (bp)                 | 2775136          || NG50 (bp)                | 2775136          || N90 (bp)                 | 218569           || L50                      | 1                || L90                      | 2                || Ns per 100 kbp           | 0                | 
 
 ## Short discussion
 

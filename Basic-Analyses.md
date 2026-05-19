@@ -174,18 +174,27 @@ The different analysis modules are:
 ## Description
 To determine which transcripts E.faecium expresses under BHI and human serum conditions, RNA-seq reads (trimmed and with high quality) are mapped against a reference genome, in our case, the de novo assembled genome from Canu.
 ## Methods
-BWA (version 0.7.19): mapping RNA-seq reads (trimmed Illumination) against the de novo assembled genome (reference genome). The algorithm used is BWA-MEM:
+**BWA (version 0.7.19):** mapping RNA-seq reads (trimmed Illumination) against the de novo assembled genome (reference genome). The algorithm used is BWA-MEM:
 * index command: constructs the FM-index for the reference genome to allow BWA to search faster for structures.
 * mem command: aligns the RNA-seq reads to the reference genome. 
-SAMtools (version 1.22.1): manipulation of the files in SAM format (Sequence Alignment/Map) obtained from the BWA analysis. SAM files are huge human readable files that contains the result of the alignment/mapping between the reads and reference genome. Since they are huge, they slow a lot the forward analysis and are very inefficient to work with. For that reason SAMtools does sorting (sort command by position and read name), indexing (index command) and converts the SAM file format to BAM files (view command), which are binary compressed files that allow faster and more efficient analysis.  
+**SAMtools (version 1.22.1):** manipulation of the files in SAM format (Sequence Alignment/Map) obtained from the BWA analysis. SAM files are huge human readable files that contains the result of the alignment/mapping between the reads and reference genome. Since they are huge, they slow a lot the forward analysis and are very inefficient to work with. For that reason SAMtools does sorting (sort command by position and read name), indexing (index command) and converts the SAM file format to BAM files (view command), which are binary compressed files that allow faster and more efficient analysis.  
 ## Results
-BWA software outputs one SAM format file for each sample, so we get 3 .sam files for each condition.
+BWA software outputs 1 SAM format file for each sample, so we get 3 .sam files for each condition.
 SAMtools software outputs are .bam files, .bam files from sorting and .bai files from indexing (BAI: Bioinformatics Alignment Index). 
 
 ## Short discussion
 
 # Differential expression analysis between rich medium and heat-inactivated serum conditions
 ## Description
+Once the mapping of the RNA-seq reads against the reference genome is done, we need to identify and quantify the transcripts (mapped reads) that have been expressed by E.faecium under both conditions, using the BAM files obtained from the mapping and the genome annotation from Prokka. 
+After the number of counts has been revealed together with the gene associated to the transcript, differential gene expression is done to ultimately reveal any possible differential expression of the genes transcribed (RNA-seq) by E.faecium between BHI and human serum conditions. 
+ 
 ## Methods
+Htseq (version 2.1.2): count the reads that map to the de novo assembled genome (reference genome) to quantify quantitatively how many transcripts are expressed for each condition (BAM files, sorted by position). It also identifies to which genes corresponds the mapped reads by using the annotation files from the reference genome (.gff Prokka file without nucleotide sequences annotated from the Canu de novo assembly).  
+The counted reads are only the ones corresponding to coding sequences (CDS command) identified by their gene ID (ID command). Htseq is a slower process but its output data is perfectly suitable for posterior DESeq2 analysis. 
+
+
 ## Results
+Htseq software output is a .txt file for each sample and condition that contains the number of reads of each transcript, identified by its ID. 
+
 ## Short discussion

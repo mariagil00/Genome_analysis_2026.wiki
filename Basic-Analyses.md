@@ -195,7 +195,8 @@ Htseq (version 2.1.2,): counts the reads that map to the de novo assembled genom
 The counted reads are only the ones corresponding to coding sequences (CDS command) identified by their gene ID (ID command). Htseq is a slower process but its output data is perfectly suitable for posterior DESeq2 analysis. 
 
 DESeq2 (R library, version 1.48.2): compares the expression of each gene/transcript based on the number of counts obtained with Htseq between BHI and human serum conditions. DESeq2 software uses a generalized linear model K_ij (i= gene, j = sample), where counts follows a Negative Binomial distribution with a fitted mean (mu_ij) and a gene-specific dispersion parameter alpha_i. From this distribution it can calculates the log2 fold change (log2FC), that measures the differential expression of each gene between the BHI and serum conditions.
-<img width="159" height="93" alt="Captura de pantalla 2026-05-19 a les 22 36 15" src="https://github.com/user-attachments/assets/250898a6-4cfa-406a-8b55-4b82ca055175" />
+<img width="159" height="93" alt="Captura de pantalla 2026-05-19 a les 22 36 15" src="https://github.com/user-attachments/assets/5d04184d-fdc1-4407-94b7-b97682cb2c95" />
+
 
 The statistical test by default to determine if a specific gene/transcript is differentially expressed between both conditions is Wald test. This test considers:
 H0, null hypothesis: No differential expression between BHI and serum conditions.

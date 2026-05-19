@@ -135,6 +135,17 @@ SLIDINGWINDOW:a:b --> scan the read with a a-base wide sliding window, cutting w
 MINLEN:n --> drop reads which are less than N bases long after these steps
 
 ## Results
+Trimmomatic: From each condition, paired and unpaired trimmed sample of each forward (R1) and reverse (R2) read. 
+Paired = contains both forward and reverse reads.
+Unpaired = only contains one read.
+Since we have 3 samples for each condition:
+| BHI                      | Serum                  |
+|--------------------------|------------------------|
+| x3 trimmed_R1_paired     | x3 trimmed_R1_paired   |
+| x3 trimmed_R1_unpaired   | x3 trimmed_R1_unpaired |
+| x3 trimmed_R2_paired     | x3 trimmed_R2_paired   |
+| x3 trimmed_R2_unpaired   | x3 trimmed_R2_unpaired |
+FastQC:
 
 ## Short discussion
 

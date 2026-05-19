@@ -128,8 +128,14 @@ RNA-seq reads used later for mapping against the reference genome (de novo assem
 ## Methods
 FastQC (version 0.12.1): check the quality of the short-reads to verify that the raw data looks good or it has problems regarding the sequencer or the starting library material. The same, FastQC allows to assess the quality of the reads after trimming them.
 Trimmomatic (version 0.39): trims, crops and removes adapters from Illumina reads. It has two modes: Paired end and single end. Our RNA-seq raw data is paired end (PE), since we have a forward and reverse read (1 and 2.fastq). PE is specified in the commands, with all the trimming steps and associated parameters:
+ILUMINACLIP:path/to/adapters --> cut adapter and other Ilumina-specific sequences from the read 
+LEADING:N --> remove bases from the start of the read if quality is below N 
+TRAILING:N --> remove bases from the end of the read if quality is below N
+SLIDINGWINDOW:a:b --> scan the read with a a-base wide sliding window, cutting when the average quality per base drops below b ()
+MINLEN:n --> drop reads which are less than N bases long after these steps
 
 ## Results
+
 ## Short discussion
 
 # RNA-Seq reads alignment against the assembled genome

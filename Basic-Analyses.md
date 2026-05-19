@@ -58,7 +58,20 @@ Also the expected genome size of the species E.faecium was specified.
 ## Results
 Report files with different extensions were obtained (html, pdf, tex, tsv, txt). 
 Report.txt shows:
-| Metric                     | Value            ||--------------------------|------------------|| # contigs                | 10               || Largest contig (bp)      | 2775136          || Total length (bp)        | 3155800          || Estimated genome size    | 3200000          || GC (%)                   | 37.79            || N50 (bp)                 | 2775136          || NG50 (bp)                | 2775136          || N90 (bp)                 | 218569           || L50                      | 1                || L90                      | 2                || Ns per 100 kbp           | 0                | 
+| Metric                     | Value            |
+|--------------------------|------------------|
+| # contigs                | 10               |
+| Largest contig (bp)      | 2775136          |
+| Total length (bp)        | 3155800          |
+| Estimated genome size    | 3200000          |
+| GC (%)                   | 37.79            |
+| N50 (bp)                 | 2775136          |
+| N90 (bp)                 | 218569           |
+| L50                      | 1                |
+| L90                      | 2                |
+| auN                      | 2456808.1        |
+| Ns per 100 kbp           | 0                |
+
 
 ## Short discussion
 

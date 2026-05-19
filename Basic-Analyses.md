@@ -8,12 +8,16 @@ Canu (version 2.3): De novo whole-genome shotgun (WGS) assembler designed for lo
 ## Results
 It outputs status messages, execution logs and some analysis to the console.
 Most of the results are found in the file with .report extension: 
+
 RAW DATA:
 Found 100836 reads --> 533813323 bases = 166.81 x coverage.
+
 CORRECTION:
 Found 77120 reads --> 114228681 bases = 132.574 x coverage.
+
 TRIMMING:
 Found 13749 reads --> 114228681 bases = 35.69 x coverage.
+
 UNITIGS: 
 Found 13710 reads --> 109388922 bases = 34.18x coverage.
 

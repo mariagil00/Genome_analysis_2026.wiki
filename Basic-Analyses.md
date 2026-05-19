@@ -13,7 +13,7 @@ RAW DATA:
 Found 100836 reads --> 533813323 bases = 166.81 x coverage.
 
 CORRECTION:
-Found 77120 reads --> 114228681 bases = 132.574 x coverage.
+Found 77120 reads --> 424235527 bases = 132.574 x coverage.
 
 TRIMMING:
 Found 13749 reads --> 114228681 bases = 35.69 x coverage.

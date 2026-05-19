@@ -97,7 +97,11 @@ tmRNA: 1
 
 # Synteny comparison with closely related genome
 ## Description
+Homology search of E745 strain of E.faecium (de novo assembled genome) with other strains to see how similar the different organisms are at gene level. 
 ## Methods
+Blast website (https://blast.ncbi.nlm.nih.gov/Blast.cgi): Basic Local Alignment Search Tool to compare our query nucleotide sequence (17338) corresponding to part of the de novo assembly genome sequence (.contigs.fasta) obtained from Canu analysis with the Blast database sequences using statistical significance. 
+<img width="616" height="295" alt="Captura de pantalla 2026-05-15 a les 21 12 53" src="https://github.com/user-attachments/assets/0a245502-e9b3-49be-9f70-96e51543b3f9" />
+Mummerplot (version 4.0.1): 
 ## Results
 ## Short discussion
 

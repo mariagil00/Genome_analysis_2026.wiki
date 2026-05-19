@@ -145,9 +145,30 @@ Since we have 3 samples for each condition:
 | x3 trimmed_R1_unpaired   | x3 trimmed_R1_unpaired |
 | x3 trimmed_R2_paired     | x3 trimmed_R2_paired   |
 | x3 trimmed_R2_unpaired   | x3 trimmed_R2_unpaired |
-FastQC:
+
+FastQC: From each condition and before/after trimming, we run a FastQC analysis, obtaining a zip and html file of each forward and reverse sample. 
+We will consider the html file to analyse the results. Html files were visualized using the ritwickdey.liveserver (version 5.7.10) extension. Html drives you to the FastQC website that reports different analysis modules to asses the quality of the reads. 
+
+Example of sample before trimming (
+<img width="274" height="524" alt="Captura de pantalla 2026-05-19 a les 18 16 50" src="https://github.com/user-attachments/assets/6450a5db-50c6-4e97-b2c5-ff53594bfdce" />
+Trimmomatic): 
+
+Example of sample after trimming:
+<img width="274" height="524" alt="Captura de pantalla 2026-05-19 a les 18 17 00" src="https://github.com/user-attachments/assets/ac5dd01e-3a4a-478a-beb5-ebe620c2b313" />
 
 ## Short discussion
+The different analysis modules are:
+* Basic statistics:
+* Per base sequence quality:
+* Per tile sequence quality:
+* Per sequence quality scores:
+* Per base sequence content:
+* Per sequence GC content:
+* Per base N content:
+* Sequence Length Distribution:
+* Sequence Duplication Levels:
+* Overrepresented sequences:
+* Adapter content:
 
 # RNA-Seq reads alignment against the assembled genome
 ## Description

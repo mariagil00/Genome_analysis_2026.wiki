@@ -253,12 +253,24 @@ TOP 20 proteins more expressed in BH:
 
 <img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/2ef282b3-f3c1-4c23-a763-358e2664abed" />
 
+Lactose permease, Tagatose-6-phosphate kinase, PTS fructose system --> **Carbohydrates metabolism**
+Acyl carrier protein, FabG, FabZ, Malonyl-CoA transacylase --> **Lipids/membrane biosynthesis**
+2-oxoglutarate carboxylase, Acetyl-CoA carboxylase --> **Central metabolism**
+
 TOP 20 proteins more expressed in Serum:
 
 <img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/9ed11d7c-8000-4523-bd1f-103a6bf57e61" />
+
+Pur proteins --> **Purines biosynthesis**
+General stress protein A, Oxidoreductases --> **General stress**
+DppE, DppC (peptides transport), OppB (oligopeptides transport), FolT (folate transport) --> **Nutrients transport**
 
 
 ## Short discussion
 The volcano plot shows a large number of significantly differentially expressed genes between BH and Serum conditions in _E. faecium E745_. Genes with positive log2FoldChange are upregulated in BH, whereas genes with negative log2FoldChange are upregulated in Serum.
 Both conditions induce strong transcriptional responses, indicated by the high number of significant genes on both sides of the plot. However, genes upregulated in Serum appear to exhibit a wider range of fold changes, suggesting more extreme regulation under this condition, while BH-associated genes seem more clustered.
 Overall, these results indicate that E. faecium adapts differently to BH and Serum environments, activating distinct sets of genes depending on the condition.
+
+The differential gene expression analysis of E. faecium E745 reveals a clear metabolic shift depending on the environmental conditions. In BHI medium, genes involved in carbohydrate metabolism, fatty acid biosynthesis, and central metabolic pathways are highly upregulated, indicating active growth and biosynthesis.
+In contrast, the Serum condition induces a distinct transcriptional response characterized by strong upregulation of purine biosynthesis genes, stress response proteins, and nutrient transport systems. This suggests that the bacterium experiences nutrient limitation and environmental stress in Serum, requiring adaptation mechanisms to maintain essential cellular functions.
+Overall, these results demonstrate that E. faecium modulates its metabolism between a rich media where it can grow and a host-conditions media where it needs to survive. 

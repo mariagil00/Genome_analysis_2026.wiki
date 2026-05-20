@@ -45,7 +45,7 @@ Output file .emmaper.annotations with all the data from the functional annotatio
 <img width="700" height="136" alt="emmapperanottationstable" src="https://github.com/user-attachments/assets/eefdacb1-1bb6-477c-8a16-8c925406fcfb" />
 I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM to visualize which are the top ones on the functional annotation to later do a better interpretation.
 <img style="width:50%; height:auto;" alt="TopGO" src="https://github.com/user-attachments/assets/cbb47781-b855-4fd8-abe2-a6a228ded379" />
-<img style="width:50%; height:auto;" alt="TopCOG" src="https://github.com/user-attachments/assets/c9a1c74c-ca10-4abd-826e-246f654f1b34" />
+<img style="width:50%; height:auto;" alt="TopCOG" src="https://github.com/user-attachments/assets/7a795283-b3df-4a9a-afea-867761a78fef" />
 <img style="width:50%; height:auto;" alt="TopKEGG_ko" src="https://github.com/user-attachments/assets/3bd825ce-8e37-49e8-9ee8-ccc1a9960655" />
 <img style="width:50%; height:auto;" alt="TopKEGG_path" src="https://github.com/user-attachments/assets/9cb3acf6-673b-458a-a4db-f5aac6cfcb53" />
 <img style="width:50%; height:auto;" alt="TopPFAM" src="https://github.com/user-attachments/assets/01968dbe-471a-4834-bb20-1fa0205d956f" />

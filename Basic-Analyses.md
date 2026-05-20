@@ -215,6 +215,7 @@ BWA software outputs 1 SAM format file for each sample, so we get 3 .sam files f
 SAMtools software outputs are .bam files, .bam files from sorting and .bai files from indexing (BAI: Bioinformatics Alignment Index). 
 
 ## Short discussion
+Both softwares worked correctly since the output files expected were obtained. 
 
 # Differential expression analysis between rich medium and heat-inactivated serum conditions
 ## Description

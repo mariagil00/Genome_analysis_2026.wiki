@@ -86,7 +86,15 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 * K02004 --> ABC.CD.P; putative ABC transport system permease protein
 
 <img style="width:50%; height:auto;" alt="TopKEGG_path" src="https://github.com/user-attachments/assets/9cb3acf6-673b-458a-a4db-f5aac6cfcb53" />
+
+* map01100 --> metabolic pathways
+* map01110 --> biosynthesis of secondary metabolites
+* map01120 --> microbial metabolism in diverse environments
+* map01130 --> biosynthesis of antibiotics
+* map02010 --> ABC transporters
+
 <img style="width:50%; height:auto;" alt="TopPFAM" src="https://github.com/user-attachments/assets/01968dbe-471a-4834-bb20-1fa0205d956f" />
+
 
 
 

@@ -249,6 +249,12 @@ Htseq software output is a .txt file for each sample and condition that contains
 DESeq2 analysis generates the basemean (gene expression normalization for all samples), log2FoldChange, lfcSE, statistics (z-score), p-value and pad for each gene. From these data we can generate a volcano plot in order to visualize the genes that are significantly more expressed in BHI (red) and Serum (blue) conditions.
 <img width="1235" height="877" alt="Volcano_plot" src="https://github.com/user-attachments/assets/0d077ce4-7f5e-485b-8283-311e0e345abe" />
 
+TOP 20 proteins more expressed in BH:
+
+TOP 20 proteins more expressed in Serum:
+<img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/9ed11d7c-8000-4523-bd1f-103a6bf57e61" />
+
+
 ## Short discussion
 The volcano plot shows a large number of significantly differentially expressed genes between BH and Serum conditions in _E. faecium E745_. Genes with positive log2FoldChange are upregulated in BH, whereas genes with negative log2FoldChange are upregulated in Serum.
 Both conditions induce strong transcriptional responses, indicated by the high number of significant genes on both sides of the plot. However, genes upregulated in Serum appear to exhibit a wider range of fold changes, suggesting more extreme regulation under this condition, while BH-associated genes seem more clustered.

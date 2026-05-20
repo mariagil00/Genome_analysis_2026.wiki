@@ -98,12 +98,7 @@ It uses .contigs.fasta file from Canu (de novo genome assembly). Kindom (prokary
 <img width="889" height="782" alt="Captura de pantalla 2026-05-19 a les 15 33 08" src="https://github.com/user-attachments/assets/9e3c81c3-d290-4eb1-8837-864d1ee88b2f" />
 
 .txt: Statistics.
-organism: Enterococcus faecium E745 
-contigs: 10
-bases: 3155800
-CDS: 3122
-tRNA: 85
-tmRNA: 1
+
 | Organism    | Enterococcus faecium E745 |
 |-------------|---------------------------|
 | contigs     | 10                        |
@@ -112,6 +107,12 @@ tmRNA: 1
 | tRNA        | 85                        |
 | tmRNA       | 1                         |
 
+Functional annotation, based on .tsv file:
+<img width="425" height="65" alt="imagen" src="https://github.com/user-attachments/assets/665c3b13-2ada-4cb4-8808-93b3411e6217" />
+
+Bar plot of TOP COG:
+
+Bar plot of TOP products:
 ## Short discussion
 
 # Synteny comparison with closely related genome

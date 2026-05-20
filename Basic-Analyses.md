@@ -73,8 +73,16 @@ Report.txt shows:
 | auN                      | 2456808.1        |
 | Ns per 100 kbp           | 0                |
 
+GC (%) = proportion of GC content
+N50 = contig size (bp) which covers 50% of the genome
+N90 = contig size (bp) which covers 50% of the genome
+L50 = number of contigs necessary to cover 50% of the genome
+L90 = number of contigs necessary to cover 90% of the genome
+auN = weighted average of all contigs size 
+Ns per 100 kbp = number of unknown bases (gaps)
 
 ## Short discussion
+The assembly shows very high quality, with only 10 contigs and a high N50 (2.77 Mb). Most of the genome is contained in a single contig (L50 = 1), indicating excellent continuity. The total assembly size (3.15 Mb) is close to the expected genome size (~3.2 Mb), suggesting high completeness. The absence of Ns indicates no gaps in the assembly. Overall, our result is a near-complete and high-quality genome assembly.
 
 # Structural and functional annotation
 ## Description

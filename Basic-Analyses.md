@@ -10,16 +10,16 @@ PacBio reads belong to the sequencing of the Enteroccocus faecium (E745 strain) 
 It outputs status messages, execution logs and some analysis to the console.
 Most of the results are found in the file with .report extension: 
 
-RAW DATA:
+  * RAW DATA:
 Found 100836 reads --> 533813323 bases = 166.81 x coverage.
 
-CORRECTION:
+ * CORRECTION:
 Found 77120 reads --> 424235527 bases = 132.574 x coverage.
 
-TRIMMING:
+ * TRIMMING:
 Found 13749 reads --> 114228681 bases = 35.69 x coverage.
 
-UNITIGS: 
+ * UNITIGS: 
 Found 13710 reads --> 109388922 bases = 34.18x coverage.
 
 Found, in version 2, after consensus generation:
@@ -58,7 +58,7 @@ Also the expected genome size of the species E.faecium was specified.
 ## Results
 Report files with different extensions were obtained (html, pdf, tex, tsv, txt). 
 Report.txt shows:
-| Metric                     | Value            |
+| Metric                   | Value            |
 |--------------------------|------------------|
 | # contigs                | 10               |
 | Largest contig (bp)      | 2775136          |
@@ -85,7 +85,9 @@ It uses .contigs.fasta file from Canu (de novo genome assembly). Kindom (prokary
 ## Results
 12 files with different extensions (gff, err, faa, ffn, fna, fsa, gbk, log, sqn, tbl, tsv, txt).
 .gff: Contains both sequences and annotations. Artemis visualization (version 18.2.0):
+
 <img width="889" height="782" alt="Captura de pantalla 2026-05-19 a les 15 33 08" src="https://github.com/user-attachments/assets/9e3c81c3-d290-4eb1-8837-864d1ee88b2f" />
+
 .txt: Statistics.
 organism: Enterococcus faecium E745 
 contigs: 10
@@ -93,6 +95,14 @@ bases: 3155800
 CDS: 3122
 tRNA: 85
 tmRNA: 1
+| Organism    | Enterococcus faecium E745 |
+|-------------|---------------------------|
+| contigs     | 10                        |
+| bases       | 3155800                   |
+| CDS         | 3122                      |
+| tRNA        | 85                        |
+| tmRNA       | 1                         |
+
 ## Short discussion
 
 # Synteny comparison with closely related genome
@@ -116,8 +126,11 @@ In red the next hits, used in our pairwise alignments to visualize sequence homo
 In Blast, the metrics for measuring statistical significance are Max/Total Score, Query Cover, E-Value, and Percent Identity.
 Mummerplot:
 E745 strain vs UK040 strain:
+
 <img width="800" height="800" alt="alignment_E745_UK04_plot" src="https://github.com/user-attachments/assets/57fcb908-43f2-48ad-ada3-1b1bb7a16aef" />
+
 E745 strain vs VRE007 strain:
+
 <img width="800" height="800" alt="alignment_E745_VRE007_plot" src="https://github.com/user-attachments/assets/e7ffd2c6-bf9f-4ef4-80cc-8bfa137719d6" />
 
 ## Short discussion
@@ -149,11 +162,12 @@ Since we have 3 samples for each condition:
 FastQC: From each condition and before/after trimming, we run a FastQC analysis, obtaining a zip and html file of each forward and reverse sample. 
 We will consider the html file to analyse the results. Html files were visualized using the ritwickdey.liveserver (version 5.7.10) extension. Html drives you to the FastQC website that reports different analysis modules to asses the quality of the reads. 
 
-Example of sample before trimming (
+Example of sample before trimming:
+
 <img width="274" height="524" alt="Captura de pantalla 2026-05-19 a les 18 16 50" src="https://github.com/user-attachments/assets/6450a5db-50c6-4e97-b2c5-ff53594bfdce" />
-Trimmomatic): 
 
 Example of sample after trimming:
+
 <img width="274" height="524" alt="Captura de pantalla 2026-05-19 a les 18 17 00" src="https://github.com/user-attachments/assets/ac5dd01e-3a4a-478a-beb5-ebe620c2b313" />
 
 ## Short discussion
@@ -195,6 +209,7 @@ Htseq (version 2.1.2,): counts the reads that map to the de novo assembled genom
 The counted reads are only the ones corresponding to coding sequences (CDS command) identified by their gene ID (ID command). Htseq is a slower process but its output data is perfectly suitable for posterior DESeq2 analysis. 
 
 DESeq2 (R library, version 1.48.2): compares the expression of each gene/transcript based on the number of counts obtained with Htseq between BHI and human serum conditions. DESeq2 software uses a generalized linear model K_ij (i= gene, j = sample), where counts follows a Negative Binomial distribution with a fitted mean (mu_ij) and a gene-specific dispersion parameter alpha_i. From this distribution it can calculates the log2 fold change (log2FC), that measures the differential expression of each gene between the BHI and serum conditions.
+
 <img width="159" height="93" alt="Captura de pantalla 2026-05-19 a les 22 36 15" src="https://github.com/user-attachments/assets/5d04184d-fdc1-4407-94b7-b97682cb2c95" />
 
 

@@ -199,18 +199,7 @@ Example of sample after trimming:
 <img width="274" height="524" alt="Captura de pantalla 2026-05-19 a les 18 17 00" src="https://github.com/user-attachments/assets/ac5dd01e-3a4a-478a-beb5-ebe620c2b313" />
 
 ## Short discussion
-The different analysis modules are:
-* Basic statistics:
-* Per base sequence quality:
-* Per tile sequence quality:
-* Per sequence quality scores:
-* Per base sequence content:
-* Per sequence GC content:
-* Per base N content:
-* Sequence Length Distribution:
-* Sequence Duplication Levels:
-* Overrepresented sequences:
-* Adapter content:
+FastQC revealed the presence of adapter contamination and sequence biases before trimming. After applying Trimmomatic, adapter content was successfully removed and sequence duplication levels improved, indicating effective preprocessing. Some warnings remain (e.g., GC content and sequence length distribution), but these are expected due to trimming and biological variability. Overall, the trimming step improved data quality and the reads are suitable for downstream analysis.
 
 # RNA-Seq reads alignment against the assembled genome
 ## Description

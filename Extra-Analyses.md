@@ -95,11 +95,13 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 
 <img style="width:50%; height:auto;" alt="TopPFAM" src="https://github.com/user-attachments/assets/01968dbe-471a-4834-bb20-1fa0205d956f" />
 
-
-
-
-Then visualization with go terms visualization and keppmapper blastkoals, from friday. 
-
+* ABC_tran - ABC transporter
+* rve - Integrase core domain
+* BPD_transp_1 - Binding-protein-dependent transport system inner membrane component
+* PTS_EIIC - Phosphotransferase system, EIIC
+* zf-ISL3  - zinc-finger of transposase IS204/IS1001/IS1096/IS1165
+* Transposase_mut - Transposase, Mutator family
+* Response_reg - Response regulator receiver domain
 
 Files .emmaper.seed_orthologs and .emmaper.hits also contains information of the best hits. 
 

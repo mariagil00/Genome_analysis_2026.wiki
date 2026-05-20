@@ -41,7 +41,11 @@ When doing functional annotation, usually softwares like Prokka or Blast assign 
 EggNOG-mapper (version 2.1.13): functional annotation of our de novo assembled genome (from Canu) by assigning functional annotation based on orthologs using the Orthologous Groups (OGs) and phylogenies from the EggNOG database. EggNOG-mapper uses as input the Prokka.faa file that contains the predicted protein sequence of each gene, since protein sequences are directly related to gene function. Comparing the sequences to its database can assign the functional annotation inferred from orthologs that is more reliable that only assinging functional annotation by sequence similarity-based methods (such as Blast and Prokka) that can assign a function from a paralogous gene, which retain sequence similarity but may evolved different functions after gene duplication, leading to misannotations.   
 
 ## Results
-Output file .emmaper.annotations with all the data from the functional annotation. Each row represents the annotation reported from a given query.
+Output file .emmaper.annotations with all the data from the functional annotation. Each row represents the annotation reported from a given query.This is how it looks:
+<img width="700" height="136" alt="emmapperanottationstable" src="https://github.com/user-attachments/assets/eefdacb1-1bb6-477c-8a16-8c925406fcfb" />
+For each query it has been reported a function with a specific E-value. Filtering the E-value with a significance higher of .... (R script), this is the functional annotation:
+Then visualization with go terms visualization and keppmapper blastkoals, from friday. 
+
 
 Files .emmaper.seed_orthologs and .emmaper.hits also contains information of the best hits. 
 

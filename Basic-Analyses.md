@@ -108,11 +108,12 @@ It uses .contigs.fasta file from Canu (de novo genome assembly). Kindom (prokary
 | tmRNA       | 1                         |
 
 Functional annotation, based on .tsv file:
+
 <img width="425" height="65" alt="imagen" src="https://github.com/user-attachments/assets/665c3b13-2ada-4cb4-8808-93b3411e6217" />
 
-Bar plot of TOP COG:
 
-Bar plot of TOP products:
+Bar plot of TOP products on CDS, tRNA and tmRNA:
+
 ## Short discussion
 
 # Synteny comparison with closely related genome

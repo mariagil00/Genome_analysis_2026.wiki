@@ -157,6 +157,11 @@ E745 strain vs VRE007 strain:
 <img style="width:50%; height:auto;" alt="alignment_E745_VRE007_plot" src="https://github.com/user-attachments/assets/e7ffd2c6-bf9f-4ef4-80cc-8bfa137719d6" />
 
 ## Short discussion
+The comparison between E745 and UK040 shows an overall conserved genome structure with clear synteny, but also reveals a large chromosomal inversion and multiple small-scale rearrangements.
+
+The comparison with VRE007 shows a more fragmented synteny pattern, indicating a higher level of genomic rearrangement and divergence compared to UK040.
+
+Since the bacterial genomes are circular but in the Mummerplot represented linearly, the starting position (ORI) is arbitrary and can be different between assemblies. For this reason, these graphs show relative genomic positions rather than true absolute positions along the circular chromosome. 
 
 # Reads preprocessing: trimming + quality check (before and after)
 ## Description

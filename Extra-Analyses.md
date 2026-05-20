@@ -106,3 +106,7 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 Files .emmaper.seed_orthologs and .emmaper.hits also contains information of the best hits. 
 
 ## Short discussion
+The eggNOG-based annotation of the E. faecium E745 genome shows a metabolically active and adaptable organism. Most GO terms correspond to general cellular and metabolic processes, indicating strong core metabolism.
+COG categories highlight functions related to replication, metabolism, transcription and translation, as well as a high proportion of unknown genes. The abundance of replication/recombination genes suggests genomic plasticity.
+KEGG and PFAM results show many transposases and ABC transporters. This indicates the presence of mobile genetic elements and active transport systems.
+Together, these features suggest a high capacity for adaptation and horizontal gene transfer. The presence of transport systems and mobile elements also points to a potential role in antibiotic resistance, which is consistent with what is known for E. faecium.

@@ -34,6 +34,10 @@ Zoom-in:
 ## Short discussion
 
 # Annotation refinement
+When doing functional annotation, usually softwares like Prokka or Blast assign functions to each gene based on sequence similarity. However, it has been seen in evolution that many genes can undergo process of duplication, generating paralogous genes within the same species, that have different functions but still keep similarities in their sequences. This phenomenon can generate incorrect functional assignment on these softwares since it can assign incorrect functions by transferring annotations from paralogous. For this reason, it's important to do a refinement in the functional annotation to identify reliable orthologs. Orthologs genes are generated from speciation processes and are more likely to conserve the function from the a
+<img width="512" height="346" alt="orthoparalo" src="https://github.com/user-attachments/assets/e74bc888-728a-4656-88c9-9d0af6461ee8" />
+ncestral gene, making the functional annotation of the gene more reliable and accurate.  
+
 ## Description
 ## Methods
 ## Results

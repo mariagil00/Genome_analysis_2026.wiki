@@ -214,6 +214,20 @@ To determine which transcripts E.faecium expresses under BHI and human serum con
 BWA software outputs 1 SAM format file for each sample, so we get 3 .sam files for each condition.
 SAMtools software outputs are .bam files, .bam files from sorting and .bai files from indexing (BAI: Bioinformatics Alignment Index). 
 
+Also, using the command: samtools flagstat samplename.bam, we can obtain the % of mapping for each sample:
+
+| BH       | % mapping |
+|----------|-----------|
+| sample 1 | 98.62%    |
+| sample 2 | 98.69%    |
+| sample 3 | 98.67%    |
+
+| Serum    | % mapping |
+|----------|-----------|
+| sample 1 | 98.31%    |
+| sample 2 | 98.41%    |
+| sample 3 | 98.35%    |
+
 ## Short discussion
 Both softwares worked correctly since the output files expected were obtained. 
 

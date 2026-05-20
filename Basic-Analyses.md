@@ -113,7 +113,9 @@ Functional annotation, based on .tsv file:
 
 
 Bar plot of TOP products on CDS:
-<img width="2181" height="1096" alt="TopProducts_CDS" src="https://github.com/user-attachments/assets/9cc0c36f-5eaa-4263-a508-7aedee6f36ea" />
+[text](
+<img width="2181" height="1096" alt="TopProducts_CDS" src="https://github.com/user-attachments/assets/2b8bbb16-e6e1-4bad-8f21-59c0aa798dda" />
+)
 
 
 ## Short discussion

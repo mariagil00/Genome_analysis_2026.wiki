@@ -230,6 +230,7 @@ Also, using the command: samtools flagstat samplename.bam, we can obtain the % o
 
 ## Short discussion
 Both softwares worked correctly since the output files expected were obtained. 
+All samples show a very high mapping rate (~98%), indicating excellent alignment quality.
 
 # Differential expression analysis between rich medium and heat-inactivated serum conditions
 ## Description

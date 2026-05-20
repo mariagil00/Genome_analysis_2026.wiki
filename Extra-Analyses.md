@@ -72,6 +72,19 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 * E --> amino acid transport and metabolism
 
 <img style="width:50%; height:auto;" alt="TopKEGG_ko" src="https://github.com/user-attachments/assets/3bd825ce-8e37-49e8-9ee8-ccc1a9960655" />
+
+* K07498 --> putative transposase
+* K07483 --> transposase
+* K07493 --> putative transposase
+* K06147 --> ABCB-BAC; ATP-binding cassette, subfamily B, bacterial
+* K02003 --> ABC.CD.A; putative ABC transport system ATP-binding protein
+* K02529 --> galR; LacI family transcriptional regulator, galactose operon repressor
+* K01990 --> ABC-2.A; ABC-2 type transport system ATP-binding protein
+* K07497 --> K07497; putative transposase
+* K01992 --> ABC-2.P; ABC-2 type transport system permease protein
+* K07284 --> srtA; sortase A [EC:3.4.22.70]
+* K02004 --> ABC.CD.P; putative ABC transport system permease protein
+
 <img style="width:50%; height:auto;" alt="TopKEGG_path" src="https://github.com/user-attachments/assets/9cb3acf6-673b-458a-a4db-f5aac6cfcb53" />
 <img style="width:50%; height:auto;" alt="TopPFAM" src="https://github.com/user-attachments/assets/01968dbe-471a-4834-bb20-1fa0205d956f" />
 

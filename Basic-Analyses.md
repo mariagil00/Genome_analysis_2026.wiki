@@ -115,9 +115,16 @@ Functional annotation, based on .tsv file:
 Bar plot of TOP products on CDS:
 <img style="width:50%; height:auto;" alt="TopProducts_CDS" src="https://github.com/user-attachments/assets/e96d3ad4-1c4a-4622-b980-71e68837118e" />
 
+Also, number of _hypothetical proteins_ is not represented but they are 1371.
 
 
 ## Short discussion
+The genome size (~3.15 Mb) and number of coding sequences (3122 CDS) are consistent with E_nterococcus faecium_. 
+In Artemis visualization we can observe that the genome shows a high gene density with minimal intergenic regions, which is a typical characteristic of bacterial genomes. Genes are distributed on both strands and often appear in clusters, suggesting the presence of operons and coordinated gene expression.
+
+The top products obtained from CDS regions have a high abundance of transposases, suggesting a genome rich in mobile genetic elements, which may contribute to genomic plasticity and horizontal gene transfer. Also, several transport systems (e.g. ABC transporters and PTS systems) were identified, suggesting adaptation to diverse nutrient sources.
+
+A considerable proportion of genes are annotated as hypothetical proteins, indicating incomplete functional characterization.
 
 # Synteny comparison with closely related genome
 ## Description

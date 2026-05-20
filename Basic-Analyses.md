@@ -254,7 +254,9 @@ TOP 20 proteins more expressed in BH:
 <img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/2ef282b3-f3c1-4c23-a763-358e2664abed" />
 
 Lactose permease, Tagatose-6-phosphate kinase, PTS fructose system --> **Carbohydrates metabolism**
+
 Acyl carrier protein, FabG, FabZ, Malonyl-CoA transacylase --> **Lipids/membrane biosynthesis**
+
 2-oxoglutarate carboxylase, Acetyl-CoA carboxylase --> **Central metabolism**
 
 TOP 20 proteins more expressed in Serum:
@@ -262,7 +264,9 @@ TOP 20 proteins more expressed in Serum:
 <img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/9ed11d7c-8000-4523-bd1f-103a6bf57e61" />
 
 Pur proteins --> **Purines biosynthesis**
+
 General stress protein A, Oxidoreductases --> **General stress**
+
 DppE, DppC (peptides transport), OppB (oligopeptides transport), FolT (folate transport) --> **Nutrients transport**
 
 

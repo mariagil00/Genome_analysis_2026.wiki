@@ -145,7 +145,9 @@ Blast: After searching for nucleotide similarity in Blast, these are the hits (m
 In green the first hit, corresponding to the same strain as the de novo assembled genome --> E745.
 In red the next hits, used in our pairwise alignments to visualize sequence homology --> UK040 and VRE007.
 In Blast, the metrics for measuring statistical significance are Max/Total Score, Query Cover, E-Value, and Percent Identity.
-Mummerplot:
+
+Mummerplots:
+
 E745 strain vs UK040 strain:
 
 <img style="width:50%; height:auto;" alt="alignment_E745_UK04_plot" src="https://github.com/user-attachments/assets/57fcb908-43f2-48ad-ada3-1b1bb7a16aef" />

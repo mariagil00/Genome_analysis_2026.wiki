@@ -112,7 +112,9 @@ Functional annotation, based on .tsv file:
 <img width="425" height="65" alt="imagen" src="https://github.com/user-attachments/assets/665c3b13-2ada-4cb4-8808-93b3411e6217" />
 
 
-Bar plot of TOP products on CDS, tRNA and tmRNA:
+Bar plot of TOP products on CDS:
+<img width="2181" height="1096" alt="TopProducts_CDS" src="https://github.com/user-attachments/assets/9cc0c36f-5eaa-4263-a508-7aedee6f36ea" />
+
 
 ## Short discussion
 

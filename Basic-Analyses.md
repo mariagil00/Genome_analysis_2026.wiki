@@ -131,7 +131,7 @@ A considerable proportion of genes are annotated as hypothetical proteins, indic
 Homology search of E745 strain of E.faecium (de novo assembled genome) with other strains to see how similar the different organisms are at gene level. 
 ## Methods
 Blast website (https://blast.ncbi.nlm.nih.gov/Blast.cgi): Basic Local Alignment Search Tool to compare our query nucleotide sequence (17338) corresponding to part of the de novo assembly genome sequence (.contigs.fasta) obtained from Canu analysis with the Blast database sequences using statistical significance. 
-<img width="616" height="295" alt="Captura de pantalla 2026-05-15 a les 21 12 53" src="https://github.com/user-attachments/assets/0a245502-e9b3-49be-9f70-96e51543b3f9" />
+<img style="width:50%; height:auto;" alt="Captura de pantalla 2026-05-15 a les 21 12 53" src="https://github.com/user-attachments/assets/0a245502-e9b3-49be-9f70-96e51543b3f9" />
 
 Mummerplot (version 4.0.1): first nucmer aligns the two sequences of interest, in our case the E745 strain de novo assembled using Canu (.contigs.fasta) vs the two other strains of E.faecium with the highest statistical significance obtained when doing Blast:
 UK040 (.FASTA from Blast website) 
@@ -141,18 +141,18 @@ Later delta-filer filters the output obtained from nucmer. Finally, the output i
 
 ## Results
 Blast: After searching for nucleotide similarity in Blast, these are the hits (matches query vs database) with the highest statistical significance:
-<img width="1206" height="464" alt="Captura de pantalla 2026-05-15 a les 21 13 24" src="https://github.com/user-attachments/assets/1987d679-d7f4-4b2e-adea-d6d824c18f44" />
+<img style="width:50%; height:auto;" alt="Captura de pantalla 2026-05-15 a les 21 13 24" src="https://github.com/user-attachments/assets/1987d679-d7f4-4b2e-adea-d6d824c18f44" />
 In green the first hit, corresponding to the same strain as the de novo assembled genome --> E745.
 In red the next hits, used in our pairwise alignments to visualize sequence homology --> UK040 and VRE007.
 In Blast, the metrics for measuring statistical significance are Max/Total Score, Query Cover, E-Value, and Percent Identity.
 Mummerplot:
 E745 strain vs UK040 strain:
 
-<img width="800" height="800" alt="alignment_E745_UK04_plot" src="https://github.com/user-attachments/assets/57fcb908-43f2-48ad-ada3-1b1bb7a16aef" />
+<img style="width:50%; height:auto;" alt="alignment_E745_UK04_plot" src="https://github.com/user-attachments/assets/57fcb908-43f2-48ad-ada3-1b1bb7a16aef" />
 
 E745 strain vs VRE007 strain:
 
-<img width="800" height="800" alt="alignment_E745_VRE007_plot" src="https://github.com/user-attachments/assets/e7ffd2c6-bf9f-4ef4-80cc-8bfa137719d6" />
+<img style="width:50%; height:auto;" alt="alignment_E745_VRE007_plot" src="https://github.com/user-attachments/assets/e7ffd2c6-bf9f-4ef4-80cc-8bfa137719d6" />
 
 ## Short discussion
 

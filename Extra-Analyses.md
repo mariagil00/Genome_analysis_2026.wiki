@@ -45,6 +45,22 @@ Output file .emmaper.annotations with all the data from the functional annotatio
 <img width="700" height="136" alt="emmapperanottationstable" src="https://github.com/user-attachments/assets/eefdacb1-1bb6-477c-8a16-8c925406fcfb" />
 I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM to visualize which are the top ones on the functional annotation to later do a better interpretation.
 <img style="width:50%; height:auto;" alt="TopGO" src="https://github.com/user-attachments/assets/cbb47781-b855-4fd8-abe2-a6a228ded379" />
+
+GO:0008150 --> biological process
+GO:0003674 --> molecular function
+GO:0005575 --> cellular component
+GO:0044464 --> obsolete cell part
+GO:0005623 --> obsolete cell
+GO:0008152 --> metabolic process
+GO:0009987 --> cellular process
+GO:0071704 --> obsolete organic substance metabolic
+GO:0044237 --> obsolete celular metabolic process
+GO:0044238 --> primary metabolic process
+GO:0003824 --> catalytic activity
+GO:0006807 --> obsolete nitrogen compound metabolic process
+GO:0005622 --> intracellular anatomical structure
+GO:0044424 --> obsolete intracellular part
+
 <img style="width:50%; height:auto;" alt="TopCOG" src="https://github.com/user-attachments/assets/7a795283-b3df-4a9a-afea-867761a78fef" />
 <img style="width:50%; height:auto;" alt="TopKEGG_ko" src="https://github.com/user-attachments/assets/3bd825ce-8e37-49e8-9ee8-ccc1a9960655" />
 <img style="width:50%; height:auto;" alt="TopKEGG_path" src="https://github.com/user-attachments/assets/9cb3acf6-673b-458a-a4db-f5aac6cfcb53" />

@@ -22,6 +22,13 @@ Running the following command in the terminal, we can obtain the statistics from
 _bcftools stats E745-1.L500_SZAXPI015146-56.vcf > file.stat
 <img width="359" height="161" alt="stats" src="https://github.com/user-attachments/assets/cedad646-bba9-459d-bbcd-00677ff1b2e7" />
 
+Integrative Genomic Viewer (IGV, version 2.19.7) genome visualization:
+Zoom-out:
+<img width="1144" height="748" alt="Captura de pantalla 2026-05-20 a les 10 47 07" src="https://github.com/user-attachments/assets/74439b6f-2320-4311-8536-047da6a3982d" />
+Zoom-in:
+<img width="1144" height="748" alt="Captura de pantalla 2026-05-20 a les 10 47 56" src="https://github.com/user-attachments/assets/98672591-9d51-49d2-a8ae-d45f7e9428f7" />
+
+
 
 
 ## Short discussion

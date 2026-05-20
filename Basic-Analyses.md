@@ -250,6 +250,7 @@ DESeq2 analysis generates the basemean (gene expression normalization for all sa
 <img width="1235" height="877" alt="Volcano_plot" src="https://github.com/user-attachments/assets/0d077ce4-7f5e-485b-8283-311e0e345abe" />
 
 TOP 20 proteins more expressed in BH:
+<img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/2ef282b3-f3c1-4c23-a763-358e2664abed" />
 
 TOP 20 proteins more expressed in Serum:
 <img style="width:50%; height:auto;" alt="image" src="https://github.com/user-attachments/assets/9ed11d7c-8000-4523-bd1f-103a6bf57e61" />

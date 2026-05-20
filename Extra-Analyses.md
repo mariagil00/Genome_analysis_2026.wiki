@@ -43,7 +43,15 @@ EggNOG-mapper (version 2.1.13): functional annotation of our de novo assembled g
 ## Results
 Output file .emmaper.annotations with all the data from the functional annotation. Each row represents the annotation reported from a given query.This is how it looks:
 <img width="700" height="136" alt="emmapperanottationstable" src="https://github.com/user-attachments/assets/eefdacb1-1bb6-477c-8a16-8c925406fcfb" />
-For each query it has been reported a function with a specific E-value. Filtering the E-value with a significance higher of .... (R script), this is the functional annotation:
+I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM to visualize which are the top ones on the functional annotation to later do a better interpretation.
+<img width="1375" height="1093" alt="TopGO" src="https://github.com/user-attachments/assets/cbb47781-b855-4fd8-abe2-a6a228ded379" />
+<img width="1375" height="1093" alt="TopCOG" src="https://github.com/user-attachments/assets/c9a1c74c-ca10-4abd-826e-246f654f1b34" />
+<img width="1375" height="1093" alt="TopKEGG_ko" src="https://github.com/user-attachments/assets/3bd825ce-8e37-49e8-9ee8-ccc1a9960655" />
+<img width="1375" height="1093" alt="TopKEGG_path" src="https://github.com/user-attachments/assets/9cb3acf6-673b-458a-a4db-f5aac6cfcb53" />
+<img width="1375" height="1093" alt="TopPFAM" src="https://github.com/user-attachments/assets/01968dbe-471a-4834-bb20-1fa0205d956f" />
+
+
+
 Then visualization with go terms visualization and keppmapper blastkoals, from friday. 
 
 

@@ -14,7 +14,13 @@ BCFtools (version 1.22.1): finds SNPs and indels in the mapped short-reads (coor
  
 ## Results
 BCFtools output is the .vcf file for our unic sample.
-.vcf file shows ......
+.vcf file shows:
+<img width="653" height="179" alt="vcffile" src="https://github.com/user-attachments/assets/0807d17e-3773-4ae1-99c8-55243666193e" />
+
+
+Running the following command in the terminal, we can obtain the statistics from the BCFtools analysis: 
+_bcftools stats E745-1.L500_SZAXPI015146-56.vcf > file.stat
+<img width="359" height="161" alt="stats" src="https://github.com/user-attachments/assets/cedad646-bba9-459d-bbcd-00677ff1b2e7" />
 
 
 

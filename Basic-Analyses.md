@@ -45,6 +45,7 @@ Contig sizes based on genome size 3.2mbp:
      90      218569             2     2993705
 
 ## Short discussion
+The Canu assembly started with high coverage (166×), showing a high quality of the raw data. During the correction and trimming steps, low-quality reads were removed, reducing the dataset to ~34× coverage, but significantly improving read quality. The final assembly (consensus) produced 9 contigs with a total length close to the expected genome size (~3.14 Mb). One major contig (~2.7 Mb) represents most of the genome, while the remaining contigs likely correspond to repetitive or difficult regions that could not be fully resolved.
 
 # Assembly evaluation
 ## Description

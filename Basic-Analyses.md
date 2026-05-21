@@ -95,7 +95,7 @@ It uses .contigs.fasta file from Canu (de novo genome assembly). Kindom (prokary
 12 files with different extensions (gff, err, faa, ffn, fna, fsa, gbk, log, sqn, tbl, tsv, txt).
 .gff: Contains both sequences and annotations. Artemis visualization (version 18.2.0):
 
-<img width="889" height="782" alt="Captura de pantalla 2026-05-19 a les 15 33 08" src="https://github.com/user-attachments/assets/9e3c81c3-d290-4eb1-8837-864d1ee88b2f" />
+<img style="width:50%; height:auto;" alt="Captura de pantalla 2026-05-19 a les 15 33 08" src="https://github.com/user-attachments/assets/9e3c81c3-d290-4eb1-8837-864d1ee88b2f" />
 
 .txt: Statistics.
 

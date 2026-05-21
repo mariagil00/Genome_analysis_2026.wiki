@@ -64,3 +64,13 @@ In this case Canu doesn’t use this algorithm based on k-mers, instead uses ove
 ## 12. Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
 This correction step removes low quality reads, overrepresented regions or adapters (same function as Trimmomatic used in Illumina short reads from RNA-seq). This is very important since it provides a posterior better accuracy of the de novo assembly from the PacBio reads, that is a type of long-read sequencing that have a relatively high error rate. 
 
+# Assembly evaluation
+## 13. How does your assembly compare with the reference assembly? What could have caused the differences?
+My de novo assembly from Canu has 10 contigs with very high contiguity (high N50 value). Also, the largest contig has a very close length compared to the expected reference genome of E.faecium and has no gaps (0 Ns per 100 kbp). 
+However, a reference assembly usually is more complete and has a better chromosome organization. Also, it contains fewer contigs, mostly just 1 per chromosome, in this case just 1 corresponding to the circular chromosome, and might include manual curation, so in general it’s highly continuous and is more accurate. 
+These differences could be due to different sequencing technology, assembly software (using different algorithms and parameters) and because usually the reference genome has been polished or manual optimization. 
+
+## 14. Do you think your assembly is better/worse than the public one?
+For all these reasons explained above I think that my assembly is worse than the public one. 
+
+

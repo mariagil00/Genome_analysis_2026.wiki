@@ -73,4 +73,28 @@ These differences could be due to different sequencing technology, assembly soft
 ## 14. Do you think your assembly is better/worse than the public one?
 For all these reasons explained above I think that my assembly is worse than the public one. 
 
+# Annotation
+## 15. What types of features are detected by the software? Would you trust the prediction of some features over others and why?
+CDS (Coding sequences) --> protein-coding sequences
+tRNA genes --> transfer RNAs
+tmRNA --> transfer messenger RNAs
+I would trust more tRNA and tmRNA genes because are highly conserved regions with strong structural signal. CDS are less reliable regarding its presence but even less their functional annotation since it depends only on sequence similarity (many hypothetical proteins).
+
+## 16. How can you evaluate the quality of the obtained functional annotation?
+One way would be comparing the functional annotation that we obtained with the annotated reference genome comparing the number of genes and functional categories and check if there’s consistency with what is expected regarding the biological functions. Also, another way is to see how many hypothetical proteins we get. 
+## 17. How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
+CDS --> 3122
+tRNA --> 85
+tmRNA --> 1
+
+Looking at the annotated genome of E. faecium E745 that is available from NCBI Genbank database under accession numbers CP014529– CP014535 (specifier in the paper), we can observe that the number of features is:
+
+CDS --> 3078
+tRNA --> 71
+
+<img width="536" height="322" alt="Captura de pantalla 2026-05-21 a les 18 43 33" src="https://github.com/user-attachments/assets/c919b889-637b-4ba1-b8f2-5f7274ebe962" />
+
+
+## 18. How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
+1371 hypothetical proteins. This can be because the database is incomplete and some of the proteins are uncharacterized or because there’s novel or strain-specific genes, as we can confirm with the top products of CDS which are transposases (mobile elements). 
 

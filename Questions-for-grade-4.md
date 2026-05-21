@@ -119,11 +119,11 @@ As shown in the results above, there’s no big differences between replicates.
 ## 22. What is the distribution of the counts per gene (plot a histogram of read counts per gene)? Are most genes expressed? How many counts would indicate that a gene is expressed?
 The histograms plots were made considering the mean of the counts of all the samples for every gene.
 
-<img width="1572" height="1130" alt="Histogram_readcounts" src="https://github.com/user-attachments/assets/4d16c81c-2e3f-478a-bd18-f0482b323709" />
+<img style="width:50%; height:auto;"  alt="Histogram_readcounts" src="https://github.com/user-attachments/assets/4d16c81c-2e3f-478a-bd18-f0482b323709" />
 
 The first plot shows the distribution of the read counts per gene which is very skewed since most of the genes have low read counts with a small number of genes that have high number of counts. This tells us that in our data (RNA-seq) only a small subset of genes is highly expressed.
 
-<img width="1572" height="1130" alt="readcounts_log10" src="https://github.com/user-attachments/assets/9a7d1aa7-dc42-451c-9659-2d2524cf13e0" />
+<img style="width:50%; height:auto;"  alt="readcounts_log10" src="https://github.com/user-attachments/assets/9a7d1aa7-dc42-451c-9659-2d2524cf13e0" />
 
 The second plot shows the distribution but after applying a log10 transformation. This creates a more symmetric distribution, but with most genes having low levels of expression and only a small fraction with high expression. 
 

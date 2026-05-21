@@ -26,7 +26,7 @@ With the command: bcftools stats E745-1.L500_SZAXPI015146-56.vcf
 
 <img width="231" height="198" alt="Captura de pantalla 2026-05-21 a les 22 55 14" src="https://github.com/user-attachments/assets/cb9d9e53-ca26-41fa-8ea4-f80e7dd5971e" />
 
-The most common substitution is from T (Thymine)  C (Cytosine) with 38 occurrences.
+The most common substitution is from T (Thymine) --> C (Cytosine) with 38 occurrences.
  
 ## 4. What is the transition/transversion ratio of your dataset?
 With the command: bcftools stats E745-1.L500_SZAXPI015146-56.vcf

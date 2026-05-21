@@ -1,4 +1,4 @@
-Welcome to my Wiki of Genome Analysis labs where I will explain everything what I'm doing in detail.
+Welcome to my Wiki for the Genome Analysis project !!!!
 
 
 _Maria Gil Sancho_

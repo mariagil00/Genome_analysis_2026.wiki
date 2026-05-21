@@ -38,6 +38,5 @@ Transitions (Ts) = 102
 Transversions (Tv) = 101  
 Ts/Tv ratio ≈ 1.01
 
-## 5. What does the SNP distribution look like across the reference genome? Do
-some regions have more SNPs than others? Why do you think that is?
+## 5. What does the SNP distribution look like across the reference genome? Do some regions have more SNPs than others? Why do you think that is?
 Based on the IGV visualization, the SNPs are distributed across the genome uniformly, so with clusters of SNPs in certain regions while other regions are sparse. This uniform distribution could be because of different factors such as biological variation (regions under selection accumulate more variants), errors in mapping due to repetitive or complex regions, different coverage (regions with higher coverage can have a higher detection of SNPs), and conserved regions (accumulate fewer variants since they are essential genes). 

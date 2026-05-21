@@ -25,6 +25,10 @@ These fails in the modules can generate several problems in downstream analysis 
 
 ## 5. How is the quality of your data after trimming?
 After using Trimmomatic on the RNA-seq data the duplications levels and the adapter content are now fine. I still got failing modules like per base sequence content or overpresented sequence but this is mostly common of RNA-seq data rather than a technical problem. 
+Example of Adapter Content module analysis in raw data (RNA_seq BH condition): Low adapter contamination in the whole read.
+<img width="824" height="588" alt="Captura de pantalla 2026-05-21 a les 12 08 11" src="https://github.com/user-attachments/assets/7a9b6a2e-706b-4a66-9c18-e0ba74b8c91a" />
+
+
 ## 6. What quality threshold did you choose for the leading/trailing/slidingwindow parameters, and why?
 * LEADING:3, to remove leading bases with a quality lower than 3
 * TRAILING:3, to remove trailing bases with a quality lower than 3

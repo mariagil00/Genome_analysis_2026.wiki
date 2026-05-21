@@ -34,3 +34,33 @@ Example of Adapter Content module analysis in raw data (RNA_seq BH condition): L
 * TRAILING:3, to remove trailing bases with a quality lower than 3
 * SLIDINGWINDOW:4:15, to cut reads when the average quality within a 4-base window drop below a Phred score of 15.
 These parameters were suggested in the Trimmomatic tutorial and might be good for RNA-seq data. 
+
+# Genome and Metagenome Assembly
+## 7. What information can you get from the plots and reports given by the assembler (if you get any)?
+The report shows the number of reads and coverage obtained in each of the stages (raw data, correction, trimming and unitigs construction). In this case we can see that our data has a high quality from the beginning and after the correction. However, the trimming process get rid of a lot of reads, lowering the coverage, that then keeps the same with the unitigs construction. On the other side it shows how many contigs have been obtained, 9 in our case, with a total of length of approximately 3.14 Mb, close to the known length of E. faecium. Also 1 bubble (problematic region) is obtained showing some difficulties in the assembly process.  
+
+## 8. What intermediate steps generate informative output about the assembly?
+Correction: removes low-quality reads and corrects errors in our Illumina long-reads.
+Trimming: removes low-quality regions and adapters.
+Unitig construction reads assembly into contigs.
+Assembly: produces final contigs and statistics for each of them.
+
+## 9. How many contigs do you expect? How many do you obtain?
+Since we are assembling de novo the genome from Enteroccocus fecium we expect to obtain one unic contig that corresponds to the bacterial circular chromosome with a length of approximately 3.2 Mb.
+From the Canu analysis I obtained 9 contigs, indicating that is not a fully resolved complete genome. However, one large contig contains aprox. 2.7 Mb, representing most of the genome, and the remaining contigs correspond to repetitive regions or unresolved sequencies from the assembly.
+
+## 10. Do you expect the same result between different assemblers, for the same data? If you tried different assemblers, what differences do you see in the result and why do you think that is?
+No, we don’t expect the same results from different de novo assemblers even using the same data. Each assembler is specified for a type of reads (short or long) and later uses different strategies (De Bruijn or overlap graph) to perform the assembly. For example:
+* Long-read assemblers (like Canu): use Overlap graphs. They will produce genomes with more contiguity and completed, so with more coverage but less accuracy. 
+* Short-reads assemblers: use De Bruijn graphs. They will produce more fragmented genomes, so with less coverage but more accuracy.
+
+
+## 11. What are the k-mers? What are the problems and benefits of choosing a small or a large k-mer?
+K-mer are short sequences of length k that are used in the genome assembly algorithms, mostly the assemblers using de Bruijn graphs. K-mer size represents the edges and k-1 mer size the nodes of the graph. In these assemblers a hash table is created for every k-mer in the data, then de Bruijn graph is constructed, simplified, the errors are removed, repeats resolved and finally the assembly is evaluated. 
+In these cases, a small k-mer will increase connectivity between reads but will have difficulties to assembly correctly repetitive regions and chances to make wrong overlaps. On the other side, a large k-mer will predict better the overlaps anf have a better resolution of the repetitive regions but will require a higher coverage (long reads).  
+
+In this case Canu doesn’t use this algorithm based on k-mers, instead uses overlap graphs. 
+
+## 12. Some assemblers can include a read-correction step before doing the assembly. What is this step doing?
+This correction step removes low quality reads, overrepresented regions or adapters (same function as Trimmomatic used in Illumina short reads from RNA-seq). This is very important since it provides a posterior better accuracy of the de novo assembly from the PacBio reads, that is a type of long-read sequencing that have a relatively high error rate. 
+

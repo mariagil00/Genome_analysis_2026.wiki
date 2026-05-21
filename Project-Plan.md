@@ -145,5 +145,5 @@ trim_ERR1801008_pass.fastq --> 181.4 MB
 
 
 # 6. **Organization** of the data.
-<img width="755" height="558" alt="Captura de pantalla 2026-04-10 a les 14 53 37" src="https://github.com/user-attachments/assets/0c7c3a3d-6392-4a94-bb60-e79f063d7d95" />
 
+<img width="415" height="746" alt="Captura de pantalla 2026-05-21 a les 23 35 16" src="https://github.com/user-attachments/assets/b06270bf-02bf-43f6-b303-9becf06491bb" />

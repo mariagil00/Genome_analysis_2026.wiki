@@ -46,6 +46,7 @@ Output file .emmaper.annotations with all the data from the functional annotatio
 I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM to visualize which are the top ones on the functional annotation to later do a better interpretation.
 <img style="width:50%; height:auto;" alt="TopGO" src="https://github.com/user-attachments/assets/cbb47781-b855-4fd8-abe2-a6a228ded379" />
 
+(Searched in https://amigo.geneontology.org/amigo)
 * GO:0008150 --> biological process
 * GO:0003674 --> molecular function
 * GO:0005575 --> cellular component
@@ -63,6 +64,7 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 
 <img style="width:50%; height:auto;" alt="TopCOG" src="https://github.com/user-attachments/assets/7a795283-b3df-4a9a-afea-867761a78fef" />
 
+(Searched in https://www.ncbi.nlm.nih.gov/research/cog/)
 * S --> unknown function
 * L --> replication, recombination and repair
 * G --> carbohydrate transport and metabolism
@@ -73,6 +75,7 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 
 <img style="width:50%; height:auto;" alt="TopKEGG_ko" src="https://github.com/user-attachments/assets/3bd825ce-8e37-49e8-9ee8-ccc1a9960655" />
 
+(Searched in https://www.genome.jp/kegg/)
 * K07498 --> putative transposase
 * K07483 --> transposase
 * K07493 --> putative transposase
@@ -87,6 +90,7 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 
 <img style="width:50%; height:auto;" alt="TopKEGG_path" src="https://github.com/user-attachments/assets/9cb3acf6-673b-458a-a4db-f5aac6cfcb53" />
 
+(Searched in https://www.genome.jp/kegg/)
 * map01100 --> metabolic pathways
 * map01110 --> biosynthesis of secondary metabolites
 * map01120 --> microbial metabolism in diverse environments
@@ -95,6 +99,7 @@ I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM t
 
 <img style="width:50%; height:auto;" alt="TopPFAM" src="https://github.com/user-attachments/assets/01968dbe-471a-4834-bb20-1fa0205d956f" />
 
+(Searched in https://pfam.xfam.org/)
 * ABC_tran - ABC transporter
 * rve - Integrase core domain
 * BPD_transp_1 - Binding-protein-dependent transport system inner membrane component

@@ -128,3 +128,27 @@ The first plot shows the distribution of the read counts per gene which is very 
 The second plot shows the distribution but after applying a log10 transformation. This creates a more symmetric distribution, but with most genes having low levels of expression and only a small fraction with high expression. 
 
 There is no strict statistical threshold to define gene expression but counts below 1–5 would be considered noise (no expression), while genes with counts ≥ 5–10 considered expressed.
+
+# # Expression analyses
+## ## 23. If your expression results differ from those in the published article, why could it be?
+Both in the paper and in my results, we have some similar results such as that in serum conditions the most expressed genes are related to carbohydrates metabolism and purines biosynthesis. However, even with the same raw data there are some differences that can occur due to variations in the analysis pipeline, like different versions and parameters used for the softwares, stochasticity and different statistical threshold and analysis. 
+## ## 24. How do the different samples and replicates cluster together?
+The samples clustering according to their growth condition with their own replicates indicate that the gene expression is mostly determined by the condition (BH or serum) in which E. faecium has grown. On the other side, similar replicates among the same condition suggests good reproducibility and low noise due to technical variability. 
+
+## ## 25. How did you sort your differential expression results? Why?
+Differential expression results were sorted based on their statistical significance (padj: adjusted p-value) and the magnitude of expression change (log2 fold change).
+Genes with low adjusted p-values (padj) were prioritized because they represent statistically significant differences after correcting for multiple testing. In addition, sorting by log2 fold change allows identification of the genes that were highly upregulated genes in BH (positive values) and in serum (negative values).
+
+## ## 26. Do you need a normalization step? What would you normalize against? Does DESeq do it?
+Yes, normalization is very important in RNA-seq analysis to correct the differences in sequencing depth and library size between samples. Without normalization, comparisons of gene expression levels between samples would be biased.
+Normalization is typically performed against library size and overall read distribution across samples. This allows expression values to be comparable across different samples.
+DESeq2 automatically performs normalization using a size factor estimation method, which scales counts based on the median ratio of gene expression values across samples. This approach corrects for differences in sequencing depth and ensures accurate downstream statistical analysis.
+
+## ## 27. What would you do to increase the statistical power of your expression analysis?
+We can do different strategies:
+* Increase number of biological replicates 
+* Increase sequencing depth
+* Filter genes that have low counts
+* Use more appropriate statistical models
+
+

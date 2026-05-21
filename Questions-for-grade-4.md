@@ -84,12 +84,15 @@ I would trust more tRNA and tmRNA genes because are highly conserved regions wit
 One way would be comparing the functional annotation that we obtained with the annotated reference genome comparing the number of genes and functional categories and check if there’s consistency with what is expected regarding the biological functions. Also, another way is to see how many hypothetical proteins we get. 
 ## 17. How many features of each kind are detected in your contigs? Do you detect the same number of features as the authors? How do they differ?
 CDS --> 3122
+
 tRNA --> 85
+
 tmRNA --> 1
 
 Looking at the annotated genome of E. faecium E745 that is available from NCBI Genbank database under accession numbers CP014529– CP014535 (specifier in the paper), we can observe that the number of features is:
 
 CDS --> 3078
+
 tRNA --> 71
 
 <img width="536" height="322" alt="Captura de pantalla 2026-05-21 a les 18 43 33" src="https://github.com/user-attachments/assets/c919b889-637b-4ba1-b8f2-5f7274ebe962" />

@@ -24,11 +24,11 @@ _bcftools stats E745-1.L500_SZAXPI015146-56.vcf > file.stat
 
 Integrative Genomic Viewer (IGV, version 2.19.7) genome visualization:
 Zoom-out:
-<img width="1150" height="712" alt="igv_snapshot_zoomout" src="https://github.com/user-attachments/assets/2a51f14e-9fbd-4401-9370-a7d893800eba" />
+<img style="width:50%; height:auto;" alt="igv_snapshot_zoomout" src="https://github.com/user-attachments/assets/2a51f14e-9fbd-4401-9370-a7d893800eba" />
 
 
 Zoom-in:
-<img width="1150" height="712" alt="igv_snapshotzoomin" src="https://github.com/user-attachments/assets/491919d2-09aa-4159-96a9-5b190a314fab" />
+<img style="width:50%; height:auto;" alt="igv_snapshotzoomin" src="https://github.com/user-attachments/assets/491919d2-09aa-4159-96a9-5b190a314fab" />
 
 
 ## Short discussion

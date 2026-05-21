@@ -103,8 +103,8 @@ tRNA --> 71
 
 # Mapping
 ## 19. What percentage of your reads map back to your contigs? Why do you think that is?
-* BH condition  98.62%, 98.69%, 98.67%
-* Serum condition  98.31%, 98.41%, 98.35%
+* BH condition --> 98.62%, 98.69%, 98.67%
+* Serum condition --> 98.31%, 98.41%, 98.35%
 They are really high values, so it shows a great mapping rate meaning that the previous de novo assembly worked well (reference) and the reads have been trimmed correctly (RNAseq Illumina reads). This high mapping read is because all these reasons and because both the reference (de novo assembled genome) and the reads (RNA-seq) belongs to the same organism and strain. 
 
 ## 20. What do you interpret from your read coverage differences across the genome?

@@ -262,7 +262,7 @@ We use the p-value adjusted for multiple testing (padj) in order to correct the 
 ## Results
 Htseq software output is a .txt file for each sample and condition that contains the number of reads of each transcript, identified by its ID. 
 DESeq2 analysis generates the basemean (gene expression normalization for all samples), log2FoldChange, lfcSE, statistics (z-score), p-value and pad for each gene. From these data we can generate a volcano plot in order to visualize the genes that are significantly more expressed in BHI (red) and Serum (blue) conditions.
-<img width="1235" height="877" alt="Volcano_plot" src="https://github.com/user-attachments/assets/0d077ce4-7f5e-485b-8283-311e0e345abe" />
+<img style="width:50%; height:auto;" alt="Volcano_plot" src="https://github.com/user-attachments/assets/0d077ce4-7f5e-485b-8283-311e0e345abe" />
 
 TOP 20 proteins more expressed in BH:
 

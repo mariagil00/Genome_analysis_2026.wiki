@@ -101,3 +101,16 @@ tRNA --> 71
 ## 18. How many genes are annotated as ‘hypothetical protein’? Why is that so? How would you tackle that problem?
 1371 hypothetical proteins. This can be because the database is incomplete and some of the proteins are uncharacterized or because there’s novel or strain-specific genes, as we can confirm with the top products of CDS which are transposases (mobile elements). 
 
+# Mapping
+## 19. What percentage of your reads map back to your contigs? Why do you think that is?
+* BH condition  98.62%, 98.69%, 98.67%
+* Serum condition  98.31%, 98.41%, 98.35%
+They are really high values, so it shows a great mapping rate meaning that the previous de novo assembly worked well (reference) and the reads have been trimmed correctly (RNAseq Illumina reads). This high mapping read is because all these reasons and because both the reference (de novo assembled genome) and the reads (RNA-seq) belongs to the same organism and strain. 
+
+## 20. What do you interpret from your read coverage differences across the genome?
+<img width="587" height="153" alt="Captura de pantalla 2026-05-21 a les 19 51 02" src="https://github.com/user-attachments/assets/5f5821eb-9bef-4632-a968-8f9cf9b99a15" />
+
+Coverage is not uniform across the genome, as shown by the wide variation in read depth values (from 0 to higher values). This reflects differences in gene expression in RNA-seq data and heterogeneous transcriptional activity across the genome.
+
+## 21. Do you see big differences between replicates?
+As shown in the results above, there’s no big differences between replicates.

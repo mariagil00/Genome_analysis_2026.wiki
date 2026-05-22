@@ -14,4 +14,4 @@ These are the **objectives** in more detail:
 Based on the reference paper, the **hypothesis** are:
 
 * The RNA‑seq analysis will reveal differential expression of genes involved in metabolic adaptation, particularly pathways related to nucleotide biosynthesis and carbohydrate metabolism under Serum conditions.
-* The genome of E. faecium E745 will contain genes conferring resistance to vancomycin, including components of the van operon.
+* The genome of E. faecium E745 will contain genes conferring resistance to vancomycin, including components of the VanHAX operon.

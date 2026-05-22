@@ -20,7 +20,9 @@ These fails in the modules can generate several problems in downstream analysis 
 # Reads preprocessing
 ## 3. How many reads have been discarded after trimming?
 Using this command: less Trimmomaticfile.out
-<img width="774" height="139" alt="Captura de pantalla 2026-05-22 a les 14 09 25" src="https://github.com/user-attachments/assets/7852e049-8853-4970-9228-934443910316" />
+
+<img width="579" height="57" alt="Captura de pantalla 2026-05-22 a les 14 18 15" src="https://github.com/user-attachments/assets/76ae0a13-c14a-4a07-ab85-1d1f87d87a8d" />
+
 
 ## 4. How can this affect your future analyses and results?
 The removal of reads during trimming reduces the total number of reads available for downstream analysis. However, this step improves data quality by eliminating low-quality bases and contaminants, leading to more accurate mapping and more reliable downstream analyses such as differential expression.

@@ -1,6 +1,6 @@
-The main goal of this study is to perform a comprehensive genome and transcriptome analysis of Enterococcus faecium E745, integrating multiple bioinformatics approaches, based on the raw data and the results from the paper .... 
+The main **goal** of this study is to perform a comprehensive genome and transcriptome analysis of Enterococcus faecium E745, integrating multiple bioinformatics approaches, based on the raw data and the results from the paper .... 
 
-These are the objectives in more detail:
+These are the **objectives** in more detail:
 
 * Evaluate the quality and preprocessing of RNA‑seq data to perform downstream analysis.
 * Perform de novo genome assembly and annotation in order to characterize the genomic content of the E745 strain.
@@ -9,7 +9,7 @@ These are the objectives in more detail:
 * Refine functional annotation using EggNOG-mapper and their indices and evaluate the completeness of metabolic pathways.
 * Assess the presence of antibiotic resistance, in this case, vancomycin resistance genes.
 
-Based on the reference paper, the hypothesis are:
+Based on the reference paper, the **hypothesis** are:
 
 * The RNA‑seq analysis will reveal differential expression of genes involved in metabolic adaptation, particularly pathways related to nucleotide biosynthesis and carbohydrate metabolism under Serum conditions.
 * The genome of E. faecium E745 will contain genes conferring resistance to vancomycin, including components of the van operon.

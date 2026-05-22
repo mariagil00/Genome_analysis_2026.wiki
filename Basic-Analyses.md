@@ -141,7 +141,9 @@ Later delta-filer filters the output obtained from nucmer. Finally, the output i
 
 ## Results
 Blast: After searching for nucleotide similarity in Blast, these are the hits (matches query vs database) with the highest statistical significance:
+
 <img style="width:50%; height:auto;" alt="Captura de pantalla 2026-05-15 a les 21 13 24" src="https://github.com/user-attachments/assets/1987d679-d7f4-4b2e-adea-d6d824c18f44" />
+
 In green the first hit, corresponding to the same strain as the de novo assembled genome --> E745.
 In red the next hits, used in our pairwise alignments to visualize sequence homology --> UK040 and VRE007.
 In Blast, the metrics for measuring statistical significance are Max/Total Score, Query Cover, E-Value, and Percent Identity.
@@ -205,11 +207,11 @@ FastQC revealed the presence of adapter contamination and sequence biases before
 ## Description
 To determine which transcripts E.faecium expresses under BHI and human serum conditions, RNA-seq reads (paired and trimmed) are mapped against a reference genome, in our case, the de novo assembled genome from Canu.
 ## Methods
-**BWA (version 0.7.19):** mapping RNA-seq reads (paired trimmed Illumina) against the de novo assembled genome (reference genome). The algorithm used is BWA-MEM:
+BWA (version 0.7.19): mapping RNA-seq reads (paired trimmed Illumina) against the de novo assembled genome (reference genome). The algorithm used is BWA-MEM:
 * index command: constructs the FM-index for the reference genome to allow BWA to search faster for structures.
 * mem command: aligns the RNA-seq reads to the reference genome. 
 
-**SAMtools (version 1.22.1):** manipulation of the files in SAM format (Sequence Alignment/Map) obtained from the BWA analysis. SAM files are huge human readable files that contains the result of the alignment/mapping between the reads and reference genome. Since they are huge, they slow a lot the forward analysis and are very inefficient to work with. For that reason SAMtools does sorting (sort command by position and read name), indexing (index command) and converts the SAM file format to BAM files (view command), which are binary compressed files that allow faster and more efficient analysis.  
+SAMtools (version 1.22.1): manipulation of the files in SAM format (Sequence Alignment/Map) obtained from the BWA analysis. SAM files are huge human readable files that contains the result of the alignment/mapping between the reads and reference genome. Since they are huge, they slow a lot the forward analysis and are very inefficient to work with. For that reason SAMtools does sorting (sort command by position and read name), indexing (index command) and converts the SAM file format to BAM files (view command), which are binary compressed files that allow faster and more efficient analysis.  
 ## Results
 BWA software outputs 1 SAM format file for each sample, so we get 3 .sam files for each condition.
 SAMtools software outputs are .bam files, .bam files from sorting and .bai files from indexing (BAI: Bioinformatics Alignment Index). 

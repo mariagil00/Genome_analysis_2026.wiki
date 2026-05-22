@@ -78,6 +78,9 @@ methods (blast…). Do you think the pathway could still be functional? Has this
 absence been reported in closely related strains or species?
 
 I used KEGG Mapper to evaluate the completeness of metabolic pathways based on the annotated KEGG Orthology (KO) identifiers. The pathway analyzed was the biosynthesis of amino acids.
+
+<img width="504" height="329" alt="Captura de pantalla 2026-05-22 a les 12 15 42" src="https://github.com/user-attachments/assets/29a783bd-3240-41ec-9879-b515874576ae" />
+
 The KEGG reconstruction shows that many enzymes in this pathway are present (indicated with red). For example, enzymes involved in Asparagine or Cysteine biosynthesis.
 However, several steps in the pathway are uncolored (white), indicating that the corresponding enzymes were not detected in the EggNOG annotation, and suggesting that these pathways are partially incomplete.
 

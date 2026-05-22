@@ -10,6 +10,7 @@ SAMtools (version 1.22.1): manipulation of the SAM file doing sorting, indexing 
 BCFtools (version 1.22.1): finds SNPs and indels in the mapped short-reads (coordinates) compared to the reference genome (de novo assembled from Canu). 
 * mpileup command: reads the BAM file, from each position in the genome it considers the base from the reference and the base of each read, from there it calculates the quality of the base (depth). Finally it calcules the genotype likelihoods: probability of observing the reads given a specific genotype. (P reads | genotype). From there, the reference genome is used to determine matches or mismatches, and with the genotype likelihood we can distinguish if the observed differences (mismatches) are more consistent with a sequencing error (noise) or SNPs.
 * call command: receives the genotype likelihood and calculates which is the most probable genotype (real genome), since reads are considered observations of the real genome. Knowing the real genome it determines if there's a SNP (different genotype as the reference genome) or not (same genotype as the reference genome). -mv (m for multi-allelic and v for variants). 
+
 *view command: converts the .bcf file to .vcf file for a better visualization of the results. 
  
 ## Results

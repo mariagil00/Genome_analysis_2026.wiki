@@ -52,7 +52,9 @@ EggNOG-mapper (version 2.1.13): functional annotation of our de novo assembled g
 
 ## Results
 Output file .emmaper.annotations with all the data from the functional annotation. Each row represents the annotation reported from a given query.This is how it looks:
+
 <img width="700" height="136" alt="emmapperanottationstable" src="https://github.com/user-attachments/assets/eefdacb1-1bb6-477c-8a16-8c925406fcfb" />
+
 I've selected the parameters GOs, COG_category, KEGG_ko, KEGG_pathway and PFAM to visualize which are the top ones on the functional annotation to later do a better interpretation.
 <img style="width:50%; height:auto;" alt="TopGO" src="https://github.com/user-attachments/assets/cbb47781-b855-4fd8-abe2-a6a228ded379" />
 

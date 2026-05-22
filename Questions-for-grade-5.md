@@ -71,11 +71,7 @@ For this reason, I decided to look at the whole de novo assembled genome through
 <img width="430" height="463" alt="Captura de pantalla 2026-05-22 a les 10 29 07" src="https://github.com/user-attachments/assets/99286c47-27df-4bc4-a484-c453ec221812" />
 
 
-## ## 3. Use KEGG Mapper to evaluate the completeness of relevant metabolic
-pathways, focus on one that seems to be partially incomplete (missing one or
-a few genes) and see if the gene/genes missing can be found by other
-methods (blast…). Do you think the pathway could still be functional? Has this
-absence been reported in closely related strains or species?
+## ## 3. Use KEGG Mapper to evaluate the completeness of relevant metabolic pathways, focus on one that seems to be partially incomplete (missing one or a few genes) and see if the gene/genes missing can be found by other methods (blast…). Do you think the pathway could still be functional? Has this absence been reported in closely related strains or species?
 
 I used KEGG Mapper to evaluate the completeness of metabolic pathways based on the annotated KEGG Orthology (KO) identifiers. The pathway analyzed was the biosynthesis of amino acids.
 
